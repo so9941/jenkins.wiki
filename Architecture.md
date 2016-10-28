@@ -3,4 +3,4 @@
 
 
 
-![How It Works](http://postimg.org/image/6ee7klfg3/)
+![How It Works](http://s13.postimg.org/yeib4viwn/jenkins_fitting.png)
