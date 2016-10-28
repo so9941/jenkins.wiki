@@ -4,7 +4,7 @@
 ***
 ### Hi everyone!
 
-We are students of MESW (Software Engineering Masters) at FEUP (Faculdade de Engenharia da Universidade do Porto).
+We are students of MESW (Master in Software Engineering) at FEUP (Faculdade de Engenharia da Universidade do Porto).
 
 We are making a reverve engineering analysis of Jenkins.
 
