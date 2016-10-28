@@ -1,5 +1,5 @@
 ## Welcome to the Jenkins wiki!
-### FEUP MESW ADS 2016/2017
+### FEUP MESW ADS 2016/2017 (Sara, Marco, Adalberto, Ricardo)
 
 ***
 ### Hey there!
