@@ -1,6 +1,6 @@
 ### Jenkins is a Continuous Integration server.
 
-* Jenkins is an open source automation server written in Java. The project was forked from Hudson and helps to automate the non-human part of the whole software development process with now common things like Continuous Integration.
+* Jenkins is an open source automation server written in **Java**. The project was forked from Hudson and helps to automate the non-human part of the whole software development process with now common things like **Continuous Integration**.
 
 * Basically Continuous Integration is the practice of running your tests on a non-developer machine automatically everytime someone pushes new code into the source repository.
 
