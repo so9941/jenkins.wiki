@@ -3,24 +3,59 @@
 In this page we will show which design patterns that we found in the Jenkin's project. For each pattern, we will explain it, show how we saw that on code and how to implement it in Java, that is the main programming language in Jenkins. <br/> <br/>
 [Here](https://github.com/so9941/jenkins/tree/master/core/src/main/java), is where you can see all design patterns that this project contains. <br/> <br/>
 
-##Creational
-###Singleton (hudson - getInstance())
-Singleton pattern exists in Jenkins project. <br/>
+***
 
-####**Intents**
+##Creational
+###Singleton
+The Singleton Pattern defines a getInstance operation which exposes the unique instance which is accessed by the clients. getInstance() is is responsible for creating its class unique instance in case it is not created yet and to return that instance. <br/><br/>
+You can see an example of this use, [here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/lifecycle/Lifecycle.java), but it's not the only one class that we can see that.<br/> 
+In that class, it is possible to view that it has a get() method that returns the single instance of the Lifecycle object, and it's how the Singleton pattern works. In that case, the Singleton class is called Lifecycle instead of Singleton (as you can see in the class diagram, bellow).
+  
+####<u>Intents</u>
 The intents of this design pattern are:
 * Ensure that only one instance of a class is created
 * Provide a global point of access to the object. <br/>
 
-####**Class Diagram**
+####<u>Class Diagram</u>
 ![Singleton](https://s11.postimg.org/xhq9cz7j7/singleton.png)
 
+####<u>How to implement in Java</u>
+```java
+class Singleton{
+private static Singleton instance;
+	private Singleton()
+	{
+		...
+	}
+
+	public static synchronized Singleton getInstance()
+	{
+		if (instance == null)
+			instance = new Singleton();
+
+		return instance;
+	}
+	...
+	public void doSomething()
+	{
+		...	
+	}
+
+}
+
+```
+
+
 ###Factory (hudson e jenkins)
+
+***
 
 ##Structural
 ###Adapter (hudson/FeedAdapter.java)
 ###Decorator (hudson/URLConnectionDecorator.java)
 ###Proxy (stapler e hudson/security)
+
+***
 
 ##Behavioral
 ###Command (hudson/cli)
