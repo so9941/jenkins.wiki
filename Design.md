@@ -5,6 +5,16 @@ In this page we will show which design patterns that we found in the Jenkin's pr
 
 ##Creational
 ###Singleton (hudson - getInstance())
+Singleton pattern exists in Jenkins project. <br/>
+
+####**Intents**
+The intents of this design pattern are:
+* Ensure that only one instance of a class is created
+* Provide a global point of access to the object. <br/>
+
+####**Class Diagram**
+![Singleton](https://s11.postimg.org/xhq9cz7j7/singleton.png)
+
 ###Factory (hudson e jenkins)
 
 ##Structural
