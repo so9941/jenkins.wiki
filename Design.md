@@ -59,4 +59,4 @@ private static Singleton instance;
 
 ##Behavioral
 ###Command (hudson/cli) - Ricardo
-###Stategy (hudson e jenkins)
+###Stategy (hudson e jenkins) - Ricardo
