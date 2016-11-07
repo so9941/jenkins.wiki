@@ -46,17 +46,17 @@ private static Singleton instance;
 ```
 
 
-###Factory (hudson e jenkins)
+###Factory (hudson e jenkins) - Adalberto
 
 ***
 
 ##Structural
-###Adapter (hudson/FeedAdapter.java)
-###Decorator (hudson/URLConnectionDecorator.java)
-###Proxy (stapler e hudson/security)
+###Adapter (hudson/FeedAdapter.java) - Ricardo
+###Decorator (hudson/URLConnectionDecorator.java) - Sara
+###Proxy (stapler e hudson/security) - Adalberto
 
 ***
 
 ##Behavioral
-###Command (hudson/cli)
+###Command (hudson/cli) - Ricardo
 ###Stategy (hudson e jenkins)
