@@ -12,7 +12,6 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 In that class, it is possible to view that it has a get() method that returns the single instance of the Lifecycle object, and it's how the Singleton pattern works. In that case, the Singleton class is called Lifecycle instead of Singleton (as you can see in the class diagram, bellow).
   
 ####<u>Intents</u>
-The intents of this design pattern are:
 * Ensure that only one instance of a class is created
 * Provide a global point of access to the object. <br/>
 
@@ -53,6 +52,16 @@ private static Singleton instance;
 ##Structural
 ###Adapter (hudson/FeedAdapter.java) - Ricardo
 ###Decorator (hudson/URLConnectionDecorator.java) - Sara
+
+####<u>Intents</u>
+* The intent of this pattern is to add additional responsibilities dynamically to an object.
+
+####<u>Class Diagram</u>
+
+####<u>How to implement in Java</u>
+```java
+```
+
 ###Proxy (stapler e hudson/security) - Adalberto
 
 ***
