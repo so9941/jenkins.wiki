@@ -58,8 +58,9 @@ Heres is an example of an Adapter Diagram.
 
 An example is an adapter that converts the interface of a Document Object Model of an XML document into a tree structure that can be displayed.
 
-
-`package hudson;
+### Example of Interface on Hudson
+```java
+package hudson;
 
 import java.util.Calendar;
 
@@ -109,8 +110,8 @@ public interface FeedAdapter<E> {
      * Author of this entry.
      */
     String getEntryAuthor(E entry);
-}`
-
+}
+```
 
 ###Decorator (hudson/URLConnectionDecorator.java) - Sara
 
