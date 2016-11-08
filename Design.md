@@ -56,7 +56,6 @@ In software engineering, the adapter pattern is a software design pattern that a
 Heres is an example of an Adapter Diagram.
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4e/Adapter_pattern.png)
 
-An example is an adapter that converts the interface of a Document Object Model of an XML document into a tree structure that can be displayed.
 
 ### Example of Interface on Hudson
 ```java
