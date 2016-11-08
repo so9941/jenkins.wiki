@@ -129,4 +129,20 @@ public interface FeedAdapter<E> {
 
 ##Behavioral
 ###Command (hudson/cli) - Ricardo
+
+Hudson has a built-in CLI client that allows you to access Hudson from a script or from your shell. This is convenient for automation of routine tasks, bulk updates, trouble diagnosis, and so on.
+
+#### Running CLI
+java -jar hudson-cli.jar [-s HUDSON_URL] command [options...] [arguments...]
+
+####HUDSON_URL can be specified via the environment variable $HUDSON_URL and the -s switch can be omitted.
+
+The 'help' command will give you the list of the available commands, which depends on the server you are talking to. E.g.,
+
+java -jar hudson-cli.jar -s http://localhost:8080 help
+####Or, in bash,
+
+export HUDSON_URL=http://localhost:8080
+java -jar hudson-cli.jar help
+
 ###Stategy (hudson e jenkins) - Ricardo
