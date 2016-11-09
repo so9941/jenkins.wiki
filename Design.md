@@ -60,7 +60,7 @@ In that Interface, it is possible to view that it has a get()  (as you can see i
 * Provide a global point of access to the object. <br/>
 
 ####<u>Class Diagram</u>
-![Singleton]( http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig10.gif)
+![Singleton](https://www.caelum.com.br/apostila-java-orientacao-objetos/interfaces/interface_autenticavel.png)
 
 ####<u>How to implement in Java</u>
 ```
