@@ -140,7 +140,7 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 
 ####<u>How to implement in Java</u>
 ```
-abstract class Funcionario {
+abstract class Vehicle{
 
   abstract double getBonificacao();
 
