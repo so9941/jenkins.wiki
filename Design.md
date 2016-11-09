@@ -123,7 +123,9 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
 
 ###Strategy (hudson e jenkins) - Ricardo
 ###Abstract
+An abstract class is a class that is declared abstract—it may or may not include abstract methods. Abstract classes cannot be instantiated, but they can be subclassed.
 
+An abstract method is a method that is declared without an implementation (without braces, and followed by a semicolon)
 . <br/><br/>
 You can see an example of this use, [here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/PluginManager.java), but it's not the only one class that we can see that in this project.<br/> 
 (as you can see in the class diagram, bellow).
