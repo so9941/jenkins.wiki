@@ -142,34 +142,34 @@ class FuncDecorator extends ADecorator {
     }
 
     private void drawFunc() {
-        // Draw the funcionality
+        // Draw the funcionality (func)
     }
 
     @Override
-    public String getDescription() {
-        return super.getDescription() + ", including vertical scrollbars";
+    public String getA() {
+        return super.getA() + ", including a new funcionality (1)";
     }
 }
 
-// The second concrete decorator which adds horizontal scrollbar functionality
-class HorizontalScrollBarDecorator extends WindowDecorator {
-    public HorizontalScrollBarDecorator (Window windowToBeDecorated) {
-        super(windowToBeDecorated);
+// The second concrete decorator which adds a functionality (named func2)
+class Func2Decorator extends ADecorator {
+    public Func2Decorator (Window aToBeDecorated) {
+        super(aToBeDecorated);
     }
 
     @Override
     public void draw() {
         super.draw();
-        drawHorizontalScrollBar();
+        drawFunc2();
     }
 
-    private void drawHorizontalScrollBar() {
-        // Draw the horizontal scrollbar
+    private void drawFunc2() {
+        // Draw the funcionality (func2)
     }
 
     @Override
     public String getA() {
-        return super.getA() + ", including a new funcionality";
+        return super.getA() + ", including a new funcionality (2)";
     }
 }
 ```
