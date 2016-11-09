@@ -145,6 +145,6 @@ java -jar hudson-cli.jar -s http://localhost:8080 help
 export HUDSON_URL=http://localhost:8080
 java -jar hudson-cli.jar help
 
-###Stategy (hudson e jenkins) - Ricardo
+###Strategy (hudson e jenkins) - Ricardo
 
 
