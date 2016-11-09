@@ -94,9 +94,84 @@ class Gerente extends Funcionario implements Autenticavel {
 * The intent of this pattern is to add additional responsibilities dynamically to an object.
 
 ####<u>Class Diagram</u>
+![decorator](https://s21.postimg.org/x8zfx6f87/decorator.png)
 
 ####<u>How to implement in Java</u>
 ```java
+// The A interface class
+public interface A{
+    public void draw(); // Draws A
+    public String getA(); // Returns a String related to A
+}
+
+class SimpleA implements A{
+    public void draw() {
+        // Draw A
+    }
+
+    public String getA() {
+        return "simple A";
+    }
+}
+
+// abstract decorator class - it implements A
+abstract class ADecorator implements A{
+    protected A AToBeDecorated; // A being decorated
+
+    public ADecorator (A aToBeDecorated) {
+        this.aToBeDecorated = aToBeDecorated;
+    }
+    public void draw() {
+        aToBeDecorated.draw(); //Delegation
+    }
+    public String getA() {
+        return aToBeDecorated.getDescription(); //Delegation
+    }
+}
+
+// The first concrete decorator which adds a functionality (named func)
+class FuncDecorator extends ADecorator {
+    public FuncDecorator (A aToBeDecorated) {
+        super(aToBeDecorated);
+    }
+
+    @Override
+    public void draw() {
+        super.draw();
+        drawFunc();
+    }
+
+    private void drawFunc() {
+        // Draw the funcionality
+    }
+
+    @Override
+    public String getDescription() {
+        return super.getDescription() + ", including vertical scrollbars";
+    }
+}
+
+// The second concrete decorator which adds horizontal scrollbar functionality
+class HorizontalScrollBarDecorator extends WindowDecorator {
+    public HorizontalScrollBarDecorator (Window windowToBeDecorated) {
+        super(windowToBeDecorated);
+    }
+
+    @Override
+    public void draw() {
+        super.draw();
+        drawHorizontalScrollBar();
+    }
+
+    private void drawHorizontalScrollBar() {
+        // Draw the horizontal scrollbar
+    }
+
+    @Override
+    public String getA() {
+        return super.getA() + ", including a new funcionality";
+    }
+}
 ```
 
 ###Proxy (stapler e hudson/security) - Adalberto
