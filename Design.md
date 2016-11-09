@@ -142,9 +142,9 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 ```
 abstract class Vehicle{
 
-  abstract double getBonificacao();
+  abstract void hank();
 
-  // outros atributos e métodos
+  // other attributes and methods
 
 }
 ```
