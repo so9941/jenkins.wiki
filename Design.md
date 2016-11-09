@@ -51,64 +51,38 @@ private static Singleton instance;
 
 ##Structural
 ###Adapter (hudson/FeedAdapter.java) - Ricardo
-In software engineering, the adapter pattern is a software design pattern that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.
+In software engineering, the adapter pattern is a software design pattern that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.<br/><br/>
+You can see an example of this use, [here]( https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FeedAdapter.java), but it's not the only one class that we can see that in this project.<br/> 
+In that Interface, it is possible to view that it has a get()  (as you can see in the class diagram, bellow).
+  
+####<u>Intents</u>
+* Ensure that only one instance of a class is created
+* Provide a global point of access to the object. <br/>
 
-Heres is an example of an Adapter Diagram.
-![](https://upload.wikimedia.org/wikipedia/commons/4/4e/Adapter_pattern.png)
+####<u>Class Diagram</u>
+![Singleton]( http://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/bell_fig10.gif)
 
-
-### Example of Interface on Hudson
-```java
-package hudson;
-
-import java.util.Calendar;
-
-/**
- * Provides a RSS feed view of the data.
- *
- * <p>
- * This interface allows data structure of any form to be exposed
- * as RSS feeds, just by writing a stateless singleton adapter code that
- * implements this interface.
- *
- * @author Kohsuke Kawaguchi
- */
-public interface FeedAdapter<E> {
-    /**
-     * Gets the human readable title of the entry.
-     * In RSS readers, this is usually displayed like an e-mail subject.
-     */
-    String getEntryTitle(E entry);
-
-    /**
-     * Gets the URL that represents this entry.
-     * Relative to context root of the Hudson.
-     */
-    String getEntryUrl(E entry);
-
-    /**
-     * Unique ID of each entry.
-     * RSS readers use this to determine what feeds are new and what are not.
-     *
-     * This needs to produce a tag URL as per RFC 4151, required by Atom 1.0.
-     */
-    String getEntryID(E entry);
-
-    /**
-     * (Potentially lengthy) plain text to be attached to the feed.
-     * Can be null.
-     */
-    String getEntryDescription(E entry);
-
-    /**
-     * Timestamp of the last change in this entry.
-     */
-    Calendar getEntryTimestamp(E entry);
-
-    /**
-     * Author of this entry.
-     */
-    String getEntryAuthor(E entry);
+####<u>How to implement in Java</u>
+```
+interface Autenticavel {
+    boolean autentica(int senha);
+  } 
+```
+```
+class Gerente extends Funcionario implements Autenticavel {
+    private int senha;
+    // outros atributos e métodos
+  
+  public boolean autentica(int senha) {
+    if(this.senha != senha) {
+      return false;
+    }
+    // pode fazer outras possíveis verificações, como saber se esse 
+    // departamento do gerente tem acesso ao Sistema
+  
+    return true;
+  }
+  
 }
 ```
 
