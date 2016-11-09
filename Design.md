@@ -129,7 +129,7 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 (as you can see in the class diagram, bellow).
   
 ####<u>Intents</u>
-* 
+* We use the keyword abstract to prevent it from being instantiated.
 *  <br/>
 
 ####<u>Class Diagram</u>
@@ -137,7 +137,13 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 
 ####<u>How to implement in Java</u>
 ```
-JAVA
+abstract class Funcionario {
+
+  abstract double getBonificacao();
+
+  // outros atributos e métodos
+
+}
 ```
 
 
