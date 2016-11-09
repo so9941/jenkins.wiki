@@ -133,7 +133,7 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 *  <br/>
 
 ####<u>Class Diagram</u>
-![Singleton](https://s11.postimg.org/xhq9cz7j7/singleton.png)
+![Singleton](http://i.stack.imgur.com/GDPOs.png)
 
 ####<u>How to implement in Java</u>
 ```
