@@ -132,7 +132,8 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
   
 ####<u>Intents</u>
 * We use the keyword abstract to prevent it from being instantiated.
-*  <br/>
+* You want to share code among several closely related classes.
+* You want to declare non-static or non-final fields. This enables you to define methods that can access and modify the state of the object to which they belong. <br/>
 
 ####<u>Class Diagram</u>
 ![Singleton](http://i.stack.imgur.com/GDPOs.png)
