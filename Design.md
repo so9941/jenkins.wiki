@@ -88,7 +88,10 @@ class Gerente extends Funcionario implements Autenticavel {
 }
 ```
 
-###Decorator (hudson/URLConnectionDecorator.java) - Sara
+###Decorator
+
+The Decorator pattern applies when there is a need to dynamically add as well as remove responsibilities to a class, and when subclassing would be impossible due to the large number of subclasses that could result. <br/><br/>
+It is possible to see an example of this pattern in this project. It has an interface ([ExtensionPoint](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/ExtensionPoint.java)), that is implemented (_implements_) by a simple class ([LabelAtomProperty](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/labels/LabelAtomProperty.java), for example) and by an abstract class ([PageDecorator](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/PageDecorator.java)). [FrameOptionsPageDecorator](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/security/FrameOptionsPageDecorator.java) and [AdministrativeMonitorsDecorator](https://github.com/so9941/jenkins/blob/96ec7a267e0efba2ec99590c871db0940e35920f/core/src/main/java/jenkins/management/AdministrativeMonitorsDecorator.java) are two examples of classes that _extends_ PageDecorator. Clearly this is an example of Decorator pattern because the interface and all classes referred, originate a similar class diagram as shown bellow.
 
 ####<u>Intents</u>
 * The intent of this pattern is to add additional responsibilities dynamically to an object.
@@ -223,6 +226,4 @@ abstract class Vehicle{
 
 }
 ```
-
-
 
