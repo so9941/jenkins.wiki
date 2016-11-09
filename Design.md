@@ -56,8 +56,10 @@ You can see an example of this use, [here]( https://github.com/so9941/jenkins/bl
 In that Interface, it is possible to view that it has a get()  (as you can see in the class diagram, bellow).
   
 ####<u>Intents</u>
-* Ensure that only one instance of a class is created
-* Provide a global point of access to the object. <br/>
+* Interface is a way through which we talk to an object.
+* An interface can define a number of methods, but never contain implementation of them. 
+* It only exposes what the object must do, not how it does, nor what it has.
+<br/>
 
 ####<u>Class Diagram</u>
 ![Singleton](https://www.caelum.com.br/apostila-java-orientacao-objetos/interfaces/interface_autenticavel.png)
