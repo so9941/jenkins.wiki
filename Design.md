@@ -64,7 +64,7 @@ You can see an example of this use, (HERE, PUT LINK)
 * Refers to the newly created object through a common interface
 
 ####<u>Class Diagram</u>
-IMAGE...
+[[https://github.com/Adalberto64/Apoio/blob/master/factory%20method%20implementation%20-%20uml%20class%20diagram.gif]]
 
 ####<u>How to implement in Java</u>
 
