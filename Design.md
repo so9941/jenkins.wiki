@@ -248,7 +248,7 @@ class Func2Decorator extends ADecorator {
 ###Proxy (stapler e hudson/security) - Adalberto
 
 ####<u>Intents</u>
-* The intent of this pattern is to ...
+* The intent of this pattern is to provide a “Placeholder” for an object to control references to it.
 
 ####<u>Class Diagram</u>
 ...
