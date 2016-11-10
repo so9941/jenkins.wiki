@@ -108,7 +108,7 @@ It is possible to see an example of this pattern in this project. It has an inte
 * The intent of this pattern is to add additional responsibilities dynamically to an object.
 
 ####<u>Class Diagram</u>
-![decorator](https://s21.postimg.org/x8zfx6f87/decorator.png)
+![Decorator](https://s12.postimg.org/5qou9fm31/decorator2.png)
 
 ####<u>How to implement in Java</u>
 ```java
