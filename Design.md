@@ -48,10 +48,16 @@ private static Singleton instance;
 ###Factory (hudson e jenkins) - Adalberto
 
 (EDITING!)
+
+You can see an example of this use, (HERE, PUT LINK)
+
 ####<u>Intents</u>
 
 * Defines an interface for creating objects, but let subclasses to decide which class to instantiate
 * Refers to the newly created object through a common interface
+
+####<u>Class Diagram</u>
+IMAGE...
 
 ####<u>How to implement in Java</u>
 
