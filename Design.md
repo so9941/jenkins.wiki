@@ -45,7 +45,9 @@ private static Singleton instance;
 ```
 
 
-###Factory (hudson e jenkins) - Adalberto
+###Factory
+
+Exposes a method for creating objects, allowing subclasses to control the actual creation process.
 
 The participants classes in this pattern are:
 
