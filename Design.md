@@ -249,6 +249,8 @@ class Func2Decorator extends ADecorator {
 
 ###Proxy (stapler e hudson/security) - Adalberto
 
+You can see an example of this use, [here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/ProxyConfiguration.java), but it's not the only one class that we can see that in this project.<br/>
+
 ####<u>Intents</u>
 * The intent of this pattern is to provide a “Placeholder” for an object to control references to it.
 
