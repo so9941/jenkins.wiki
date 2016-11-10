@@ -210,6 +210,8 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
   export HUDSON_URL=http://localhost:8080
   java -jar hudson-cli.jar help
 
+Command design pattern encapsulates commands (method calls) in objects allowing us to issue requests without knowing the requested operation or the requesting object. Command design pattern provides the options to queue commands, undo/redo actions and other manipulations. </br>
+
 ####<u>Intents</u>
 * Encapsulates a request in an object
 * Allows the parameterization of clients with different requests
