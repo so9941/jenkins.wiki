@@ -75,7 +75,7 @@ public interface Target {
  void printList(ArrayList < String > list);
 }
 
-public class Adapterimplements Target {
+public class Adapter implements Target {
  public void printList(ArrayList < String > list) {
   //Converting ArrayList<String> to String so that we can pass String to 
   // adaptee class String listString = ""; 
