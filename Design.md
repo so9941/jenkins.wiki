@@ -210,7 +210,9 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
   export HUDSON_URL=http://localhost:8080
   java -jar hudson-cli.jar help
 
-Command design pattern encapsulates commands (method calls) in objects allowing us to issue requests without knowing the requested operation or the requesting object. Command design pattern provides the options to queue commands, undo/redo actions and other manipulations. </br>
+Command design pattern encapsulates commands (method calls) in objects allowing us to issue requests without knowing the requested operation or the requesting object. Command design pattern provides the options to queue commands, undo/redo actions and other manipulations. </br></br>
+
+It is possible to see an example of this pattern in this project. It has an abstract class named [CLICommand](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/cli/CLICommand.java) that implements an interface ([ExtensionPoint](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/ExtensionPoint.java)). This CLICommand acts like the _Command_ (shown bellow on class diagram). Exists a class named [LogoutCommand](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/cli/LogoutCommand.java) (ConcreteCommand) that _extends_ CLICommand and all methods are override. This class uses a [ClientAuthenticationCache](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/cli/ClientAuthenticationCache.java) object and this is the _Receiver_. </br>
 
 ####<u>Intents</u>
 * Encapsulates a request in an object
