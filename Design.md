@@ -209,6 +209,73 @@ It is possible to see an example of this pattern in this project. It has an abst
 
 ####<u>How to implement in Java</u>
 ```java
+//Command
+public interface Command{
+  public void execute();
+}
+
+
+//Concrete Command
+public class ConcreteCommand implements Command{
+
+  Receiver receiver;
+  public ConcreteCommand(Receiver receiver){
+    this.receiver = receiver;
+  }
+  public void execute(){
+    receiver.func();
+  }
+}
+
+//Concrete Command 2
+public class Concrete2Command implements Command{
+
+  Receiver receiver;
+  public Concrete2Command(Receiver receiver){
+    this.receiver = receiver;
+  }
+  public void execute(){
+    receiver.func2();
+  }
+}
+
+//Receiver
+public class Receiver{
+  private boolean on;
+  public void func(){
+    on = true;
+  }
+  public void func2(){
+    on = false;
+  }
+}
+
+//Invoker
+public class Invoker{
+  private Command command;
+  public void setCommand(Command command){
+    this.command = command;
+  }
+  public void func3(){
+    command.execute();
+  }
+}
+
+//Client to use the invoker
+public class Client{
+  public static void main(String[] args)    {
+    Client client = new Client();
+    Receiver receiver = new Receiver();
+    Command concreteC = new ConcreteCommand(receiver);
+    Command concrete2C = new Concrete2Command(receiver);
+    //concrete command - 1
+    client.setCommand(concreteC);
+    client.func3();
+    //concrete command - 2
+    client.setCommand(concrete2C);
+    client.func3();
+  }
+}
 ```
 
 
