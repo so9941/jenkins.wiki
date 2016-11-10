@@ -47,7 +47,16 @@ private static Singleton instance;
 
 ###Factory (hudson e jenkins) - Adalberto
 
+(EDITING!)
+####<u>Intents</u>
+
+* Ensure that only one instance of a class is created.
+* Provide a global point of access to the object.
+
+
 ***
+
+
 
 ##Structural
 ###Adapter 
