@@ -51,10 +51,46 @@ private static Singleton instance;
 ####<u>Intents</u>
 
 * Defines an interface for creating objects, but let subclasses to decide which class to instantiate
-*  Refers to the newly created object through a common interface
+* Refers to the newly created object through a common interface
+
+####<u>How to implement in Java</u>
+
+
+```java
+public interface Product { … }
+
+public abstract class Creator 
+{
+	public void anOperation() 
+	{
+		Product product = factoryMethod();
+	}
+	
+	protected abstract Product factoryMethod();
+}
+
+public class ConcreteProduct implements Product { … }
+
+public class ConcreteCreator extends Creator 
+{
+	protected Product factoryMethod() 
+	{
+		return new ConcreteProduct();
+	}
+}
+
+public class Client 
+{
+	public static void main( String arg[] ) 
+	{
+		Creator creator = new ConcreteCreator();
+		creator.anOperation();
+	}
+}
+
+```
 
 ***
-
 
 
 ##Structural
