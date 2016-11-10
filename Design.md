@@ -222,6 +222,16 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
 
 
 ###Strategy (hudson e jenkins) - Ricardo
+####<u>Intents</u>
+* <br/>
+
+####<u>Class Diagram</u>
+![Singleton](
+
+####<u>How to implement in Java</u>
+```java
+```
+
 ###Abstract
 An abstract class is a class that is declared abstract—it may or may not include abstract methods. Abstract classes cannot be instantiated, but they can be subclassed.
 
