@@ -247,7 +247,11 @@ class Func2Decorator extends ADecorator {
 }
 ```
 
-###Proxy (stapler e hudson/security) - Adalberto
+###Proxy
+
+Sometimes we need the ability to control the access to an object. For example if we need to use only a few methods of some costly objects we'll initialize those objects when we need them entirely. Until that point we can use some light objects exposing the same interface as the heavy objects. These light objects are called proxies and they will instantiate those heavy objects when they are really need and by then we'll use some light objects instead.
+
+This ability to control the access to an object can be required for a variety of reasons: controlling when a costly object needs to be instantiated and initialized, giving different access rights to an object, as well as providing a sophisticated means of accessing and referencing objects running in other processes, on other machines.
 
 You can see an example of this use, [here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/ProxyConfiguration.java), but it's not the only one class that we can see that in this project.<br/>
 
