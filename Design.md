@@ -50,9 +50,8 @@ private static Singleton instance;
 (EDITING!)
 ####<u>Intents</u>
 
-* Ensure that only one instance of a class is created.
-* Provide a global point of access to the object.
-
+* Defines an interface for creating objects, but let subclasses to decide which class to instantiate
+*  Refers to the newly created object through a common interface
 
 ***
 
