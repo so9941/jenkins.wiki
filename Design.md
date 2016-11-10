@@ -222,30 +222,3 @@ It is possible to see an example of this pattern in this project. It has an abst
 ####<u>How to implement in Java</u>
 ```java
 ```
-
-###Abstract
-An abstract class is a class that is declared abstract—it may or may not include abstract methods. Abstract classes cannot be instantiated, but they can be subclassed.
-
-An abstract method is a method that is declared without an implementation (without braces, and followed by a semicolon)
-. <br/><br/>
-You can see an example of this use, [here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/PluginManager.java), but it's not the only one class that we can see that in this project.<br/> 
-(as you can see in the class diagram, bellow).
-  
-####<u>Intents</u>
-* We use the keyword abstract to prevent it from being instantiated.
-* You want to share code among several closely related classes.
-* You want to declare non-static or non-final fields. This enables you to define methods that can access and modify the state of the object to which they belong. <br/>
-
-####<u>Class Diagram</u>
-![Singleton](http://i.stack.imgur.com/GDPOs.png)
-
-####<u>How to implement in Java</u>
-```
-abstract class Vehicle{
-
-  abstract void hank();
-
-  // other attributes and methods
-
-}
-```
