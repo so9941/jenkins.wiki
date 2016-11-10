@@ -214,7 +214,7 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
 * <br/>
 
 ####<u>Class Diagram</u>
-![Singleton](https://s18.postimg.org/j1bgfpml5/command.png)
+![Command](https://s18.postimg.org/j1bgfpml5/command.png)
 
 ####<u>How to implement in Java</u>
 ```java
@@ -226,7 +226,7 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
 * <br/>
 
 ####<u>Class Diagram</u>
-![Singleton](
+![Strategy](
 
 ####<u>How to implement in Java</u>
 ```java
