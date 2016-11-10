@@ -53,16 +53,14 @@ private static Singleton instance;
 ###Adapter (hudson/FeedAdapter.java) - Ricardo
 In software engineering, the adapter pattern is a software design pattern that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.<br/><br/>
 You can see an example of this use, [here]( https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FeedAdapter.java), but it's not the only one class that we can see that in this project.<br/> 
-In that Interface, it is possible to view that it has a get()  (as you can see in the class diagram, bellow).
   
 ####<u>Intents</u>
-* Interface is a way through which we talk to an object.
-* An interface can define a number of methods, but never contain implementation of them. 
-* It only exposes what the object must do, not how it does, nor what it has.
-<br/>
+* Convert the interface of a class into another interface clients expect.
+* Adapter lets classes work together, that could not otherwise because of incompatible interfaces.
+</br>
 
 ####<u>Class Diagram</u>
-![Singleton](https://www.caelum.com.br/apostila-java-orientacao-objetos/interfaces/interface_autenticavel.png)
+![Singleton](https://s17.postimg.org/q89xjnx4f/adapter.png)
 
 ####<u>How to implement in Java</u>
 ```
@@ -226,4 +224,3 @@ abstract class Vehicle{
 
 }
 ```
-
