@@ -284,7 +284,7 @@ public class Client{
 * <br/>
 
 ####<u>Class Diagram</u>
-![Strategy](
+![Strategy](https://s21.postimg.org/gqk5fdrtj/strategy.png)
 
 ####<u>How to implement in Java</u>
 ```java
