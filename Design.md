@@ -259,11 +259,101 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 * The intent of this pattern is to provide a “Placeholder” for an object to control references to it.
 
 ####<u>Class Diagram</u>
-...
+[[https://github.com/Adalberto64/Apoio/blob/master/proxy-design-pattern-image-example-uml-class-diagram.png]]
 
 
 ####<u>How to implement in Java</u>
+The next example is how to implement the above class diagram.
+Consider an image viewer program that lists and displays high resolution photos. The program has to show a list of all photos however it does not need to display the actual photo until the user selects an image item from a list.
+
+The code below shows the Image interface representing the Subject.
+The interface has a single method showImage() that the Concrete Images must implement to render an image to screen.
 ```java
+package proxy;
+
+/**
+ * Subject Interface
+ */
+public interface Image {
+
+	public void showImage();
+	
+}
+```
+
+The code below shows the Proxy implementation, the image proxy is a virtual proxy that creates
+and loads the actual image object on demand, thus saving the cost of loading an image into memory
+until it needs to be rendered:
+```java
+package proxy;
+
+/**
+ * Proxy
+ */
+public class ImageProxy implements Image {
+
+	/**
+	 * Private Proxy data 
+	 */
+	private String imageFilePath;
+	
+	/**
+	 * Reference to RealSubject
+	 */
+	private Image proxifiedImage;
+	
+	
+	public ImageProxy(String imageFilePath) {
+		this.imageFilePath= imageFilePath;	
+	}
+	
+	@Override
+	public void showImage() {
+
+		// create the Image Object only when the image is required to be shown
+		
+		proxifiedImage = new HighResolutionImage(imageFilePath);
+		
+		// now call showImage on realSubject
+		proxifiedImage.showImage();
+		
+	}
+
+}
+```
+
+The code below displays the RealSubject Implementation, which is the concrete
+and heavyweight implementation of the image interface.
+The High resolution image, loads a high resolution image from disk, and renders
+it to screen when showImage() is called.
+```java
+package proxy;
+
+/**
+ * RealSubject
+ */
+public class HighResolutionImage implements Image {
+
+	public HighResolutionImage(String imageFilePath) {
+		
+		loadImage(imageFilePath);
+	}
+
+	private void loadImage(String imageFilePath) {
+
+		// load Image from disk into memory
+		// this is heavy and costly operation
+	}
+
+	@Override
+	public void showImage() {
+
+		// Actual Image rendering logic
+
+	}
+
+}
+
 ```
 
 ***
