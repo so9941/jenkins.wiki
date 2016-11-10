@@ -247,6 +247,17 @@ class Func2Decorator extends ADecorator {
 
 ###Proxy (stapler e hudson/security) - Adalberto
 
+####<u>Intents</u>
+* The intent of this pattern is to ...
+
+####<u>Class Diagram</u>
+...
+
+
+####<u>How to implement in Java</u>
+```java
+```
+
 ***
 
 ##Behavioral
