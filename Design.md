@@ -56,7 +56,7 @@ The participants classes in this pattern are:
 
 All concrete products are subclasses of the Product class, so all of them have the same basic implementation, at some extent. The Creator class specifies all standard and generic behavior of the products and when a new product is needed, it sends the creation details that are supplied by the client to the ConcreteCreator. Having this diagram in mind, it is easy for us now to produce the code related to it.
 
-You can see an example of this use, (HERE, PUT LINK)
+You can see an example of this use, [here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/console/ConsoleAnnotatorFactory.java), but it's not the only one class that we can see that in this project.
 
 ####<u>Intents</u>
 
