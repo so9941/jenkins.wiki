@@ -281,7 +281,9 @@ public class Client{
 
 ###Strategy (hudson e jenkins) - Ricardo
 ####<u>Intents</u>
-* <br/>
+* Defines a family of algorithms, encapsulate each one, and make them interchangeable. 
+* Strategy lets the algorithm vary independently from clients that use it.
+<br/>
 
 ####<u>Class Diagram</u>
 ![Strategy](https://s21.postimg.org/gqk5fdrtj/strategy.png)
