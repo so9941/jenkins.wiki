@@ -52,7 +52,7 @@ private static Singleton instance;
 ##Structural
 ###Adapter 
 In software engineering, the adapter pattern is a software design pattern that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.<br/><br/>
-You can see an example of this use in this project. It has an interface [BuildListener] (https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/model/BuildListener.java) with two void methods (started and finished), and the [BuildListenerAdapter]( https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/util/BuildListenerAdapter.java) class that _implements_ that interface and _overrides_ _started_ and _finished_ methods.  <br/> 
+You can see an example of this use in this project. It has an interface [BuildListener] (https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/model/BuildListener.java) with two void methods (_started_ and _finished_), and the [BuildListenerAdapter]( https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/util/BuildListenerAdapter.java) class that _implements_ that interface and _overrides_ _started_ and _finished_ methods.  <br/> 
   
 ####<u>Intents</u>
 * Convert the interface of a class into another interface clients expect.
