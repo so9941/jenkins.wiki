@@ -50,9 +50,10 @@ private static Singleton instance;
 ***
 
 ##Structural
-###Adapter (hudson/FeedAdapter.java) - Ricardo
+###Adapter 
 In software engineering, the adapter pattern is a software design pattern that allows the interface of an existing class to be used as another interface. It is often used to make existing classes work with others without modifying their source code.<br/><br/>
 You can see an example of this use, [here]( https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FeedAdapter.java), but it's not the only one class that we can see that in this project.<br/> 
+EXPLICAR PORQUE
   
 ####<u>Intents</u>
 * Convert the interface of a class into another interface clients expect.
@@ -63,26 +64,39 @@ You can see an example of this use, [here]( https://github.com/so9941/jenkins/bl
 ![Singleton](https://s17.postimg.org/q89xjnx4f/adapter.png)
 
 ####<u>How to implement in Java</u>
-```
-interface Autenticavel {
-    boolean autentica(int senha);
-  } 
-```
-```
-class Gerente extends Funcionario implements Autenticavel {
-    private int senha;
-    // outros atributos e métodos
-  
-  public boolean autentica(int senha) {
-    if(this.senha != senha) {
-      return false;
-    }
-    // pode fazer outras possíveis verificações, como saber se esse 
-    // departamento do gerente tem acesso ao Sistema
-  
-    return true;
+```java
+public class Adaptee {
+ public void print(String s) {
+  System.out.println(s);
+ }
+}
+
+public interface Target {
+ void printList(ArrayList < String > list);
+}
+
+public class Adapterimplements Target {
+ public void printList(ArrayList < String > list) {
+  //Converting ArrayList<String> to String so that we can pass String to 
+  // adaptee class String listString = ""; 
+  for (String s: list) {
+   listString += s + "\t";
   }
-  
+  // instantiating adaptee class 
+  Adaptee printString = new PrintString();
+  ps.print(listString);
+ }
+}
+
+public class AdapterDesignPatternMain {
+ public static void main(String[] args) {
+  ArrayList < String > list = new ArrayList < String > ();
+  list.add("one");
+  list.add("two");
+  list.add("three");
+  Adapter pl = new Adapter();
+  pl.printList(list);
+ }
 }
 ```
 
