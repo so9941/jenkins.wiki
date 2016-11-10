@@ -193,7 +193,7 @@ class Func2Decorator extends ADecorator {
 ***
 
 ##Behavioral
-###Command (hudson/cli) - Ricardo
+###Command
 
 Command design pattern encapsulates commands (method calls) in objects allowing us to issue requests without knowing the requested operation or the requesting object. Command design pattern provides the options to queue commands, undo/redo actions and other manipulations. </br></br>
 
