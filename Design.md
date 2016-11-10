@@ -55,7 +55,7 @@ In software engineering, the adapter pattern is a software design pattern that a
 You can see an example of this use in this project. It has an interface [BuildListener] (https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/model/BuildListener.java) with two void methods (_started_ and _finished_), and the [BuildListenerAdapter]( https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/util/BuildListenerAdapter.java) class that _implements_ that interface and _overrides_ _started_ and _finished_ methods.  <br/> 
   
 ####<u>Intents</u>
-* Convert the interface of a class into another interface clients expect.
+* Converts the interface of a class into another interface clients expect.
 * Adapter lets classes work together, that could not otherwise because of incompatible interfaces.
 </br>
 
@@ -211,7 +211,9 @@ Hudson has a built-in CLI client that allows you to access Hudson from a script 
   java -jar hudson-cli.jar help
 
 ####<u>Intents</u>
-* <br/>
+* Encapsulates a request in an object
+* Allows the parameterization of clients with different requests
+* Allows saving the requests in a queue<br/>
 
 ####<u>Class Diagram</u>
 ![Command](https://s18.postimg.org/j1bgfpml5/command.png)
