@@ -12,26 +12,51 @@ Jenkins is written in Java, and it uses Google Guice [4] as a lightweight depend
 
 ## Jenkins Dependency Injection
 Jenkins contains an abstract class ExtensionFinder, which other classes can extend in order to allow Jenkins to discover dependency injection containers. The class can be found [here](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/ExtensionFinder.java).
+```java
+List < Module > modules = new ArrayList < > ();
+modules.add(new AbstractModule() {
+ @Override
+ protected void configure() {
+  Jenkins j = Jenkins.getInstance();
+  bind(Jenkins.class).toInstance(j);
+  bind(PluginManager.class).toInstance(j.getPluginManager());
+ }
+});
+modules.add(new SezpozModule(sezpozIndex));
+
+for (ExtensionComponent < Module > ec: moduleFinder.find(Module.class, Hudson.getInstance())) {
+ modules.add(ec.getInstance());
+}
+
+try {
+ container = Guice.createInjector(modules);
+} catch (Throwable e) {
+ LOGGER.log(Level.SEVERE, "Failed to create Guice container from all the plugins", e);
+ // failing to load all bindings are disastrous, so recover by creating minimum that works
+ // by just including the core
+ container = Guice.createInjector(new SezpozModule(loadSezpozIndices(Jenkins.class.getClassLoader())));
+}
+```
 
 ## Jenkins Dependency Injection Configuration
 Google Guice dependency injection configuration in Jenkins.java class (Root object of the system) can be found [here](https://github.com/so9941/jenkins/blob/3e2e01717976a1f1221874bfd576429c5c48b8a6/core/src/main/java/jenkins/model/Jenkins.java).
 ```java
-    // set up Guice to enable injection as early as possible
-    // before this milestone, ExtensionList.ensureLoaded() won't actually try to locate instances
-    ExtensionList.lookup(ExtensionFinder.class).getComponents();
+// set up Guice to enable injection as early as possible
+// before this milestone, ExtensionList.ensureLoaded() won't actually try to locate instances
+ExtensionList.lookup(ExtensionFinder.class).getComponents();
 ```
 
 ## Testing Dependency Injection
 ExtensionFinderTest.java class to test dependency injection can be found [here](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/test/src/test/java/hudson/ExtensionFinderTest.java).
 ```java
-    /**
-     * Extensions are Guice components, so it should support injection.
-     */
-    public void testInjection() {
-        InjectingExtension i = PageDecorator.all().get(InjectingExtension.class);
-        assertNotNull(i.foo);
-        assertEquals("lion king",i.value);
-    }
+/**
+ * Extensions are Guice components, so it should support injection.
+*/
+public void testInjection() {
+    InjectingExtension i = PageDecorator.all().get(InjectingExtension.class);
+    assertNotNull(i.foo);
+    assertEquals("lion king",i.value);
+}
 ```
 
 [1] [Architectural Patterns, Svetlin Nakov, Telerik Corporation](http://www.slideshare.net/nakov/architectural-patterns-and-software-architectures-clientserver-multitier-mvc-mvp-mvvm-ioc-di-soa-cloud-computing?ref=https://www.linkedin.com/)
