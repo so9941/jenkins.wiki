@@ -2,13 +2,29 @@
 
 ##Repository
 
+### In the Project
+![Repository](https://avandeursen.files.wordpress.com/2013/12/jenkins-architecture.png?w=640)
+
 ##Pipes and Filters
+
+### In the Project
 
 ##Interpreter
 
+### In the Project
+
 ##Layered
 
+### In the Project
+
 ##Event Systems
+
+
+### In the Project
+Jenkins supports the "master/slave" mode, where the workload of building projects are delegated to multiple "slave" nodes, allowing a single Jenkins installation to host a large number of projects, or to provide different environments needed for builds/tests. This document describes this mode and how to use it.
+
+
+***
 
 
 ###O que é para fazer em cada estilo:
