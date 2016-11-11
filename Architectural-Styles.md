@@ -1,4 +1,20 @@
-#Architectural Styles </br>
+#Architectural Styles
+
+##Repository
+
+##Pipes and Filters
+
+##Interpreter
+
+##Layered
+
+##Event Systems
+
+
+###O que é para fazer em cada estilo:
+* O que é/para que serve
+* Porque é que achamos adequado o estilo, tendo em conta o projecto
+
 ### Estilos que falamos:
 * Repository - integra com repositórios </br>
 * Pipes and Filters
