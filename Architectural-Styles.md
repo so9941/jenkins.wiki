@@ -1,4 +1,4 @@
-#Architecture Styles </br>
+#Architectural Styles </br>
 Estilos que falamos:
 * Repository - integra com repositórios
 * Pipes and Filters
