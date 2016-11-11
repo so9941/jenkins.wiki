@@ -45,7 +45,7 @@ private static Singleton instance;
 ```
 
 
-###Factory
+###Factory Method
 
 Exposes a method for creating objects, allowing subclasses to control the actual creation process.
 
@@ -66,7 +66,7 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 * Refers to the newly created object through a common interface
 
 ####<u>Class Diagram</u>
-[[https://github.com/Adalberto64/Apoio/blob/master/factory%20method%20implementation%20-%20uml%20class%20diagram.gif]]
+[[https://s16.postimg.org/418zxmt1h/factory.png]]
 
 ####<u>How to implement in Java</u>
 
