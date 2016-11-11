@@ -17,7 +17,7 @@
 
 ### In the Project
 
-##Event Systems
+##Event Systems - Implicit Invocation
 
 
 ### In the Project
@@ -26,6 +26,10 @@ Jenkins supports the "master/slave" mode, where the workload of building project
 As it is possible to see in the image bellow, the _Master_ has some _Slaves_ to execute some tasks.
 
 ![Event System](http://image.slidesharecdn.com/jenkinsforjavaworld-140723031508-phpapp02/95/jenkins-for-java-world-8-638.jpg?cb=1406085432)
+
+And if we compare this image with the image bellow, we can see that the Implicit Invocation is similar to this master/slave mode that exists in Jenkins. 
+
+![Implicit Invocation](https://s21.postimg.org/w3m6b0jdj/Captura_de_Ecr_172.png)
 
 
 ***
