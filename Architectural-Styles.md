@@ -48,18 +48,3 @@ As it is possible to see in the image bellow, the _Master_ has some _Slaves_ to 
 And if we compare this image with the image bellow, we can see that the Implicit Invocation is similar to this master/slave mode that exists in Jenkins.  
 
 ![Implicit Invocation](https://s14.postimg.org/65qk2vysx/Captura_de_Ecr_172.png)
-
-
-***
-
-
-###O que é para fazer em cada estilo:
-* O que é/para que serve
-* Porque é que achamos adequado o estilo, tendo em conta o projecto
-
-### Estilos que falamos:
-* Repository - integra com repositórios </br>
-* Pipes and Filters
-* Interpreter - tem algumas classes que referem interpretadores
-* Layered
-* Comunicação Explicita/Implicita - Por causa do slave/master (havia uma imagem que dava para perceber isto)
