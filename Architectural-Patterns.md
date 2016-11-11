@@ -11,7 +11,7 @@ In Jenkins, IoC is implemented using **Dependency Injection** [2], where impleme
 Jenkins is written in Java, and it uses Google Guice [4] as a lightweight dependency injection. Guice alleviates the need for factories and the use of new in Java code. Guice's @Inject annotation replaces the "new" instruction.
 
 ## Jenkins Dependency Injection
-Jenkins contains an abstract class ExtensionFinder, which other classes can extend in order to allow Jenkins to discover dependency injection containers. The class can be found [here](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/ExtensionFinder.java).
+Jenkins contains an abstract class ExtensionFinder.java, which other classes can extend in order to allow Jenkins to discover dependency injection containers. The class can be found [here](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/ExtensionFinder.java).
 The modules are discovered and then injected in the active Jenkins instance.
 ```java
 List < Module > modules = new ArrayList < > ();
