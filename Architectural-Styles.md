@@ -1,8 +1,10 @@
 #Architectural Styles
 
 ##Repository
+In a repository style there are two quite distinct kinds of components: a central data structure represents the current state, and a collection of independent components operate on the central data store. Interactions between the repository and its external components can vary significantly between systems.
 
 ### In the Project
+This project interacts with repositories
 ![Repository](https://avandeursen.files.wordpress.com/2013/12/jenkins-architecture.png?w=640)
 
 ##Pipes and Filters
