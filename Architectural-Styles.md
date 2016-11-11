@@ -4,7 +4,10 @@
 In a repository style there are two quite distinct kinds of components: a central data structure represents the current state, and a collection of independent components operate on the central data store. Interactions between the repository and its external components can vary significantly between systems.
 
 ### In the Project
-This project interacts with repositories </br>
+This project interacts with repositories. If we see [that](https://wiki.jenkins-ci.org/display/JENKINS/Repository+Connector+Plugin), Jenkins has a Repository Connector Plugin that adds features for resolving artifacts from a Maven repository like Nexus or Artifactory.</br>
+When installing this plugin, you'll be given an additional build parameter 'Maven Repository Artifact' and a build step 'Artifact Resolver', allowing you to select versions from a remote repository and to download the artifact.</br>
+The Repository Connector Plugin can also be used to deploy artifacts to target servers and it uses Sonatype's Aether API internally to resolve artifacts from a repository and to determine the sorting order of versions.  </br>
+
 ![Repository](https://avandeursen.files.wordpress.com/2013/12/jenkins-architecture.png?w=640)
 
 ##Pipes and Filters
