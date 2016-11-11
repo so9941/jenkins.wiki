@@ -19,8 +19,12 @@
 
 ##Event Systems - Implicit Invocation
 
+The idea behind implicit invocation is that instead of invoking a procedure directly, a component can announce (or broadcast) one or more events. Other components in the system can register an interest in an event by associating a procedure with the event. When the event is announced the system itself invokes all of the procedures that have been registered for the event. Thus an event announcement ``implicitly'' causes the invocation of procedures in other modules. </br>
+The components in an implicit invocation style are modules whose interfaces provide both a collection of procedures (as with abstract data types) and a set of events. 
+
 
 ### In the Project
+
 Jenkins supports the "master/slave" mode, where the workload of building projects are delegated to multiple "slave" nodes, allowing a single Jenkins installation to host a large number of projects, or to provide different environments needed for builds/tests. This document describes this mode and how to use it.
 
 As it is possible to see in the image bellow, the _Master_ has some _Slaves_ to execute some tasks.
