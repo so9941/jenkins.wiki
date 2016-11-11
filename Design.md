@@ -445,7 +445,11 @@ public class Client{
 ```
 
 
-###Strategy (hudson e jenkins) - Ricardo
+###Strategy
+There are common situations when classes differ only in their behavior. For this cases is a good idea to isolate the algorithms in separate classes in order to have the ability to select different algorithms at runtime. <br/><br/>
+
+<br/>
+
 ####<u>Intents</u>
 * Defines a family of algorithms, encapsulate each one, and make them interchangeable. 
 * Strategy lets the algorithm vary independently from clients that use it.
@@ -456,4 +460,51 @@ public class Client{
 
 ####<u>How to implement in Java</u>
 ```java
+public interface IStrategy {
+ public int func();
+}
+
+public class ConcreteAbstractA implements IStrategy {
+ public int func() {
+  System.out.println("ConcreteAbstractA");
+  return 1;
+ }
+}
+
+public class ConcreteAbstractB implements IStrategy {
+ public int func() {
+  System.out.println("ConcreteAbstractB");
+  return 0;
+ }
+}
+
+public class Context {
+ IStrategy strategy;
+ String name;
+
+ public Context(String name) {
+  this.name = name;
+ }
+
+ public void setstrategy(IStrategy strategy) {
+  this.strategy = strategy;
+ }
+
+ public IStrategy getstrategy() {
+  return strategy;
+ }
+
+ public void func2() {
+  System.out.println("func2");
+  int command = strategy.func();
+ }
+
+ public String getName() {
+  return name;
+ }
+
+ public void setName(String name) {
+  this.name = name;
+ }
+}
 ```
