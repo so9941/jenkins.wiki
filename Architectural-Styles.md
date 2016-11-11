@@ -29,7 +29,7 @@ As it is possible to see in the image bellow, the _Master_ has some _Slaves_ to 
 
 And if we compare this image with the image bellow, we can see that the Implicit Invocation is similar to this master/slave mode that exists in Jenkins.  
 
-![Implicit Invocation](https://s21.postimg.org/w3m6b0jdj/Captura_de_Ecr_172.png)
+![Implicit Invocation](https://s14.postimg.org/65qk2vysx/Captura_de_Ecr_172.png)
 
 
 ***
