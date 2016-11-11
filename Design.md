@@ -448,7 +448,7 @@ public class Client{
 ###Strategy
 There are common situations when classes differ only in their behavior. For this cases is a good idea to isolate the algorithms in separate classes in order to have the ability to select different algorithms at runtime. <br/><br/>
 
-<br/>
+This project has at least an exemple of this pattern. It has an interface ([PluginStrategy](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/PluginStrategy.java)) like IStrategy (bellow in the diagram). It has one class ([ClassicPluginStrategy](https://github.com/so9941/jenkins/blob/57fc2185da383e904a2a714f2d945426a92bfc3e/core/src/main/java/hudson/ClassicPluginStrategy.java)) that _implements_ this interface (PluginStrategy), like ConcreteStartegyA for example. And at least, it has one class ([PluginManager](https://github.com/so9941/jenkins/blob/96ec7a267e0efba2ec99590c871db0940e35920f/core/src/main/java/hudson/PluginManager.java)) that has an instance of PluginStrategy (private final PluginStrategy strategy) that is used in some methods and constructor of this class, like Context (class diagram).<br/>
 
 ####<u>Intents</u>
 * Defines a family of algorithms, encapsulate each one, and make them interchangeable. 
