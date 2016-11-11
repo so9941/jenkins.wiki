@@ -11,6 +11,8 @@ The Repository Connector Plugin can also be used to deploy artifacts to target s
 ![Repository](https://avandeursen.files.wordpress.com/2013/12/jenkins-architecture.png?w=640)
 
 ##Pipes and Filters
+In a pipe and filter style each component has a set of inputs and a set of outputs. A component reads streams of data on its inputs and produces streams of data on its outputs, delivering a complete instance of the result in a standard order. This is usually accomplished by applying a local transformation to the input streams and computing incrementally so output begins before input is consumed. Hence components are termed “filters”. The connectors of this style serve as conduits for the streams, transmitting outputs of one filter to inputs of another. Hence the connectors are termed “pipes”.
+
 
 ### In the Project
 
