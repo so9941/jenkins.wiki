@@ -23,6 +23,8 @@
 ### In the Project
 Jenkins supports the "master/slave" mode, where the workload of building projects are delegated to multiple "slave" nodes, allowing a single Jenkins installation to host a large number of projects, or to provide different environments needed for builds/tests. This document describes this mode and how to use it.
 
+As it is possible to see in the image bellow, the _Master_ has some slaves to execute some tasks.
+
 ![Event System](http://image.slidesharecdn.com/jenkinsforjavaworld-140723031508-phpapp02/95/jenkins-for-java-world-8-638.jpg?cb=1406085432)
 
 
@@ -39,8 +41,3 @@ Jenkins supports the "master/slave" mode, where the workload of building project
 * Interpreter - tem algumas classes que referem interpretadores
 * Layered
 * Comunicação Explicita/Implicita - Por causa do slave/master (havia uma imagem que dava para perceber isto)
-
-</br> </br>
-### Imagens que podemos fazer referência:
-![Repository](https://avandeursen.files.wordpress.com/2013/12/jenkins-architecture.png?w=640)
-![Event System](http://image.slidesharecdn.com/jenkinsforjavaworld-140723031508-phpapp02/95/jenkins-for-java-world-8-638.jpg?cb=1406085432)
