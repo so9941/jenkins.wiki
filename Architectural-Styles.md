@@ -6,13 +6,19 @@ In a repository style there are two quite distinct kinds of components: a centra
 ### In the Project
 This project interacts with repositories. If we see [that](https://wiki.jenkins-ci.org/display/JENKINS/Repository+Connector+Plugin), Jenkins has a Repository Connector Plugin that adds features for resolving artifacts from a Maven repository like Nexus or Artifactory.</br>
 When installing this plugin, you'll be given an additional build parameter 'Maven Repository Artifact' and a build step 'Artifact Resolver', allowing you to select versions from a remote repository and to download the artifact.</br>
-The Repository Connector Plugin can also be used to deploy artifacts to target servers and it uses Sonatype's Aether API internally to resolve artifacts from a repository and to determine the sorting order of versions.  </br>
+The Repository Connector Plugin can also be used to deploy artifacts to target servers and it uses Sonatype's Aether API internally to resolve artifacts from a repository and to determine the sorting order of versions.  </br> </br>
+
+Also Jenkins uses the file system to store its data. Some data, like console output, are stored just as plain text file, some are stored as Java property files. But the majority of the structured data, such as how a project is configured, or various records of the build, are persisted by using XStream. </br>
+
+This allows object state to be persisted relatively easily (including those from plugins), but one must pay attention to what's serialized in XML, and take measures to preserve backward compatibility. For example, in various parts of Jenkins you see the transient keyword (which instructs XStream not to bind the field to XML), fields left strictly for backward compatibility, or re-construction of in-memory data structure after data is loaded. </br>
+
+As data is persisted, the repository style is included in Jenkins.
+
 
 ![Repository](https://avandeursen.files.wordpress.com/2013/12/jenkins-architecture.png?w=640)
 
 ##Pipes and Filters
 In a pipe and filter style each component has a set of inputs and a set of outputs. A component reads streams of data on its inputs and produces streams of data on its outputs, delivering a complete instance of the result in a standard order. This is usually accomplished by applying a local transformation to the input streams and computing incrementally so output begins before input is consumed. Hence components are termed “filters”. The connectors of this style serve as conduits for the streams, transmitting outputs of one filter to inputs of another. Hence the connectors are termed “pipes”.
-
 
 ### In the Project
 
