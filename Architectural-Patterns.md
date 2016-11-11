@@ -25,16 +25,16 @@ modules.add(new AbstractModule() {
 modules.add(new SezpozModule(sezpozIndex));
 
 for (ExtensionComponent < Module > ec: moduleFinder.find(Module.class, Hudson.getInstance())) {
- modules.add(ec.getInstance());
+    modules.add(ec.getInstance());
 }
 
 try {
- container = Guice.createInjector(modules);
+    container = Guice.createInjector(modules);
 } catch (Throwable e) {
- LOGGER.log(Level.SEVERE, "Failed to create Guice container from all the plugins", e);
- // failing to load all bindings are disastrous, so recover by creating minimum that works
- // by just including the core
- container = Guice.createInjector(new SezpozModule(loadSezpozIndices(Jenkins.class.getClassLoader())));
+    LOGGER.log(Level.SEVERE, "Failed to create Guice container from all the plugins", e);
+    // failing to load all bindings are disastrous, so recover by creating minimum that works
+    // by just including the core
+    container = Guice.createInjector(new SezpozModule(loadSezpozIndices(Jenkins.class.getClassLoader())));
 }
 ```
 
