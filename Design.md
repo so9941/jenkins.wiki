@@ -259,7 +259,7 @@ You can see an example of this use, [here](https://github.com/so9941/jenkins/blo
 * The intent of this pattern is to provide a “Placeholder” for an object to control references to it.
 
 ####<u>Class Diagram</u>
-[[https://github.com/Adalberto64/Apoio/blob/master/proxy-design-pattern-image-example-uml-class-diagram.png]]
+[[https://s16.postimg.org/vjz683jo5/proxy.png]]
 
 
 ####<u>How to implement in Java</u>
