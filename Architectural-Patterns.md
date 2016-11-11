@@ -15,12 +15,12 @@ Jenkins contains an abstract class ExtensionFinder, which other classes can exte
 ```java
 List < Module > modules = new ArrayList < > ();
 modules.add(new AbstractModule() {
- @Override
- protected void configure() {
-  Jenkins j = Jenkins.getInstance();
-  bind(Jenkins.class).toInstance(j);
-  bind(PluginManager.class).toInstance(j.getPluginManager());
- }
+    @Override
+    protected void configure() {
+        Jenkins j = Jenkins.getInstance();
+        bind(Jenkins.class).toInstance(j);
+        bind(PluginManager.class).toInstance(j.getPluginManager());
+    }
 });
 modules.add(new SezpozModule(sezpozIndex));
 
