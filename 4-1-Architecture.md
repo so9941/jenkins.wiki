@@ -9,11 +9,16 @@ The views are used to describe the system from the viewpoint of different stakeh
 ***
 
 ## Development View (Ricardo)
+Definição + Falar no projecto
 
 ## Logical View (Sara)
+Definição + Falar no projecto
 
 ## Physical View (Marco)
+Definição + Falar no projecto
 
 ## Process View (Adalberto)
+Definição + Falar no projecto
 
 ## Scenarios (Todos)
+Definição + Falar no projecto
