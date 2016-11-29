@@ -24,5 +24,5 @@ Definição + Falar no projecto
 Definição + Falar no projecto
 
 
-[1] [4+1 architectural view model](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model)
+[1] [4+1 architectural view model](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model) </br>
 [2] [Applying 4+1 View Architecture with UML2](http://www.sparxsystems.com.au/downloads/whitepapers/FCGSS_US_WP_Applying_4+1_w_UML2.pdf)
