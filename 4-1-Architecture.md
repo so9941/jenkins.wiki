@@ -30,10 +30,14 @@ The logical view is concerned with the functionality that the system provides to
 
 
 ## Physical View (Marco)
-Definição + Falar no projecto
+The physical view depicts the system from a system engineer's point of view. It is concerned with the topology of software components on the physical layer as well as the physical connections between these components.
 
 ###UML diagrams used to represent this view
+* Deployment diagrams
+
 ### Viewer
+* System engineer
+
 ###In the Project
 
 ## Process View (Adalberto)
