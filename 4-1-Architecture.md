@@ -2,9 +2,9 @@
 
 4+1 is a view model designed by Philippe Kruchten for "describing the architecture of software-intensive systems, based on the use of multiple, concurrent views": _Development_ view, _Logical_ view, _Physical_ view and _Process_ view, as you can see bellow.
 
-![4+1](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/4%2B1_Architectural_View_Model.svg/531px-4%2B1_Architectural_View_Model.svg.png)
+![4+1](https://s13.postimg.org/k75rmhu93/Captura_de_Ecr_244.png)
 
-The views are used to describe the system from the viewpoint of different stakeholders, such as end-users, developers and project managers. In addition, Use Cases or _Scenarios_ were selected to illustrate the architecture serving as the 'plus one' view.
+The views are used to describe the system from the viewpoint of different stakeholders, such as end-users, developers and project managers. Using several concurrent views or perspectives, with different notations each one addressing one specific set for concerns. In addition, Use Cases or _Scenarios_ were selected to illustrate the architecture serving as the 'plus one' view.
 
 ***
 
@@ -29,4 +29,4 @@ Definição + Falar no projecto
 
 [1] [4+1 architectural view model](https://en.wikipedia.org/wiki/4%2B1_architectural_view_model) </br>
 
-[2] [Applying 4+1 View Architecture with UML 2](http://www.sparxsystems.com.au/downloads/whitepapers/FCGSS_US_WP_Applying_4+1_w_UML2.pdf)
+[2] [4+1 View Model of Software Architecture](https://www.google.pt/url?sa=t&rct=j&q=&esrc=s&source=web&cd=10&cad=rja&uact=8&ved=0ahUKEwiru-ntks7QAhWIchQKHWOWDA4QFghOMAk&url=http%3A%2F%2Fplg.uwaterloo.ca%2F~holt%2Fcs%2F446%2F08%2Fslides%2Fmazeiar-kruchten-4%2B1.ppt&usg=AFQjCNFnNE2nOzD3CPtETTzDf-YnCUDcfA&sig2=ViS7bAKSnhNhdJ4Teo2w4A)
