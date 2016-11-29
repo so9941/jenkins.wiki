@@ -4,7 +4,7 @@
 
 ![4+1](https://s13.postimg.org/k75rmhu93/Captura_de_Ecr_244.png)
 
-The views are used to describe the system from the viewpoint of different stakeholders, such as end-users, developers and project managers. Using several concurrent views or perspectives, with different notations each one addressing one specific set for concerns. In addition, Use Cases or _Scenarios_ were selected to illustrate the architecture serving as the 'plus one' view.
+The views are used to describe the system from the viewpoint of different stakeholders, such as end-users, developers and project managers. Using several concurrent views or perspectives, with different notations each one is addressed to one specific set for concerns. In addition, Use Cases or _Scenarios_ were selected to illustrate the architecture serving as the 'plus one' view.
 
 ***
 
