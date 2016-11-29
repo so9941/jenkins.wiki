@@ -13,6 +13,7 @@ Definição + Falar no projecto
 
 ###UML diagrams used to represent this view
 ### Viewer: End-user
+###In the Project
 
 ## Logical View (Sara)
 The logical view is concerned with the functionality that the system provides to end-users. 
@@ -22,27 +23,32 @@ The logical view is concerned with the functionality that the system provides to
 * Class diagrams
 * State diagrams.
 
-### Viewer: End-user
+### Viewer: 
+* End-user
 
-Definição + Falar no projecto
+###In the Project
+
 
 ## Physical View (Marco)
 Definição + Falar no projecto
 
 ###UML diagrams used to represent this view
 ### Viewer: End-user
+###In the Project
 
 ## Process View (Adalberto)
 Definição + Falar no projecto
 
 ###UML diagrams used to represent this view
 ### Viewer: End-user
+###In the Project
 
 ## Scenarios (Todos)
 Definição + Falar no projecto
 
 ###UML diagrams used to represent this view
 ### Viewer: End-user
+###In the Project
 
 
 
