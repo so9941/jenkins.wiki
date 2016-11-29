@@ -2,7 +2,7 @@
 
 4+1 is a view model designed by Philippe Kruchten for "describing the architecture of software-intensive systems, based on the use of multiple, concurrent views": _Development_ view, _Logical_ view, _Physical_ view and _Process_ view, as you can see bellow.
 
-![4+1](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/4%2B1_Architectural_View_Model.svg/531px-4%2B1_Architectural_View_Model.svg.png)
+![4+1](https://s11.postimg.org/wn7wezzar/Captura_de_Ecr_243.png)
 
 The views are used to describe the system from the viewpoint of different stakeholders, such as end-users, developers and project managers. In addition, Use Cases or _Scenarios_ were selected to illustrate the architecture serving as the 'plus one' view.
 
