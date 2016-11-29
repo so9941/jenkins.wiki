@@ -11,17 +11,38 @@ The views are used to describe the system from the viewpoint of different stakeh
 ## Development View (Ricardo)
 Definição + Falar no projecto
 
+###UML diagrams used to represent this view
+### Viewer: End-user
+
 ## Logical View (Sara)
+The logical view is concerned with the functionality that the system provides to end-users. 
+
+###UML diagrams used to represent this view
+* Activity diagrams
+* Class diagrams
+* State diagrams.
+
+### Viewer: End-user
+
 Definição + Falar no projecto
 
 ## Physical View (Marco)
 Definição + Falar no projecto
 
+###UML diagrams used to represent this view
+### Viewer: End-user
+
 ## Process View (Adalberto)
 Definição + Falar no projecto
 
+###UML diagrams used to represent this view
+### Viewer: End-user
+
 ## Scenarios (Todos)
 Definição + Falar no projecto
+
+###UML diagrams used to represent this view
+### Viewer: End-user
 
 
 
