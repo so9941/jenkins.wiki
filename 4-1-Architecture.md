@@ -12,6 +12,7 @@ The views are used to describe the system from the viewpoint of different stakeh
 Definição + Falar no projecto
 
 ###UML diagrams used to represent this view
+Package diagram
 ### Viewer
 ###In the Project
 
