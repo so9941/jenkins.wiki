@@ -26,14 +26,13 @@ The Packages are imported inside the program.
 
 ### Viewer
 ###In the Project
-Example of a package import in Jenkins/Hudson
+You can see ([here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FileSystemProvisionerDescriptor.java)) of a package import in Jenkins/Hudson
+
 ```java
 package hudson;
 
 import hudson.model.Descriptor;
-import hudson.model.Hudson;
-import jenkins.ExtensionComponentSet;
-import jenkins.ExtensionFilter;
+import hudson.model.TaskListener;
 ```
 
 
