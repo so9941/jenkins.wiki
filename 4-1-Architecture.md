@@ -120,7 +120,7 @@ This fifth view describe the architecture which is illustrated using a small set
 
 ###In the Project
 ```diff
-- DESCREVER USE CASES COM CENARIOS PARA CADA UM
+- WRITE USE CASES WITH SCENARIOS FOR EACH ONE
 ```
 
 
