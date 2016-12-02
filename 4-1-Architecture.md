@@ -112,7 +112,10 @@ Recommended Configuration for Small Team:
 The process view deals with the dynamic aspects of the system, explains the system processes and how they communicate, and focuses on the runtime behavior of the system. The process view addresses concurrency, distribution, integrators, performance, and scalability, etc.
 
 ###UML diagrams used to represent this view
-* Activity diagram
+* Activity diagram (tmp)
+
+![](http://1.bp.blogspot.com/-xx3bfftFjYU/VcWpnwPYFJI/AAAAAAAABso/0Iy77cOGp-Q/s1600/deployment-activity-deployment.jpg)
+
 
 ### Viewer
 * Integrators
