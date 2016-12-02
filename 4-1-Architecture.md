@@ -47,6 +47,16 @@ To represent how Jenkins works, it is possible represent the flow with a state d
 ## Physical View (Marco)
 The physical view depicts the system from a system engineer's point of view. It is concerned with the topology of software components on the physical layer as well as the physical connections between these components.
 
+Minimum Recommended Configuration:
+* Java 7
+* 256MB free memory
+* 1GB+ free disk space
+
+Recommended Configuration for Small Team:
+* Java 8
+* 1GB+ free memory
+* 50GB+ free disk space
+
 ###UML diagrams used to represent this view
 * Deployment diagrams
 
