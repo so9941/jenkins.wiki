@@ -72,12 +72,13 @@ Recommended Configuration for Small Team:
 * 50GB+ free disk space
 
 ## Process View (Adalberto)
-Definição + Falar no projecto
+
+The process view deals with the dynamic aspects of the system, explains the system processes and how they communicate, and focuses on the runtime behavior of the system. The process view addresses concurrency, distribution, integrators, performance, and scalability, etc.
 
 ###UML diagrams used to represent this view
 * Activity diagram
 
-The process view deals with the dynamic aspects of the system, explains the system processes and how they communicate, and focuses on the runtime behavior of the system. The process view addresses concurrency, distribution, integrators, performance, and scalability, etc. UML diagrams to represent process view include the activity diagram.
+UML diagrams to represent process view include the activity diagram.
 ### Viewer
 * Integrators
 
