@@ -23,15 +23,10 @@ Package diagram
 
 This a representation of a Package Diagram present in Jenkins/Hudson.
 The Packages are imported inside the program.
-* Example of import package:
-
-``package hudson;
-``import hudson.model.Describable;
-``import hudson.model.Descriptor;
-
 
 ### Viewer
 ###In the Project
+Example of a package import in Jenkins/Hudson
 
 ## Logical View (Sara)
 The logical view is concerned with the functionality that the system provides to end-users. 
