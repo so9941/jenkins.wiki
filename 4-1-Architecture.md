@@ -9,7 +9,7 @@ The views are used to describe the system from the viewpoint of different stakeh
 ***
 
 ## Development View (Ricardo)
-Definição + Falar no projecto
+A package diagram in the Unified Modeling Language depicts the dependencies between the packages that make up a model.
 
 ###UML diagrams used to represent this view
 Package diagram
