@@ -54,6 +54,13 @@ The physical view depicts the system from a system engineer's point of view. It 
 * System engineer
 
 ###In the Project
+Jenkins require Java (7 or higher) to run. That means that it can be installed in Unix/Linux or Windows environments.
+
+Jenkins can run stand-alone in it’s own process using it’s own _web server_. It can also run as one _servlet _in an existing framework, such as Tomcat.
+When running as a web server, Jenkins listens on port 8080. When running within a servlet, a _".war"_ file is generated to be placed inside the container. 
+
+Jenkins does not uses relational or non-relational databases. Jenkins uses the file system to store its data. Some data, like console output, are stored just as _plain text file_, some are stored as _Java property files_. But the majority of the structured data, such as how a project is configured, or various records of the build, are persisted by using _XStream_ (XML serialization).
+
 Minimum Recommended Configuration:
 * Java 7
 * 256MB free memory
@@ -63,10 +70,6 @@ Recommended Configuration for Small Team:
 * Java 8
 * 1GB+ free memory
 * 50GB+ free disk space
-
-Jenkins can run stand-alone in it’s own process using it’s own web server. It can also run as one servlet in an existing framework, such as Tomcat.
-
-Jenkins listen on port 8080.
 
 ## Process View (Adalberto)
 Definição + Falar no projecto
