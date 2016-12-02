@@ -47,6 +47,13 @@ To represent how Jenkins works, it is possible represent the flow with a state d
 ## Physical View (Marco)
 The physical view depicts the system from a system engineer's point of view. It is concerned with the topology of software components on the physical layer as well as the physical connections between these components.
 
+###UML diagrams used to represent this view
+* Deployment diagrams
+
+### Viewer
+* System engineer
+
+###In the Project
 Minimum Recommended Configuration:
 * Java 7
 * 256MB free memory
@@ -60,14 +67,6 @@ Recommended Configuration for Small Team:
 Jenkins can run stand-alone in it’s own process using it’s own web server. It can also run as one servlet in an existing framework, such as Tomcat.
 
 Jenkins listen on port 8080.
-
-###UML diagrams used to represent this view
-* Deployment diagrams
-
-### Viewer
-* System engineer
-
-###In the Project
 
 ## Process View (Adalberto)
 Definição + Falar no projecto
