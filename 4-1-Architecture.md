@@ -21,12 +21,17 @@ The logical view is concerned with the functionality that the system provides to
 ###UML diagrams used to represent this view
 * Activity diagrams
 * Class diagrams
-* State diagrams.
+* State diagrams
 
 ### Viewer
 * End-user
 
 ###In the Project
+
+
+To show an example of a _Class Diagram_ that is included in this type of view, we can begin to see [CoreEnvironmentContributor](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/model/CoreEnvironmentContributor.java) class, located at _jenkins/model_. This class extends an abstract class, called [EnvironmentContributor](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/EnvironmentContributor.java) - _hudson/model_. And that class implements an interface already referred in [Design Patterns](https://github.com/so9941/jenkins/wiki/Design-Patterns) file - [ExtensionPoint](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/ExtensionPoint.java) interface. After that, if we analyze, there are many abstract classes that implements that interface too - [WokspaceListener](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/WorkspaceListener.java), [BuildStepListener](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/BuildStepListener.java), [ComputerPanelBox](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/ComputerPanelBox.java), [TransientViewActionFactory](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/hudson/model/TransientViewActionFactory.java), [InstallStateFilter](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/install/InstallStateFilter.java), [SlaveSystemInfo](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/slaves/systemInfo/SlaveSystemInfo.java), [PingFailureAnalyzer](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/slaves/PingFailureAnalyzer.java), [WorkspaceLocator](https://github.com/so9941/jenkins/blob/08def67a18eee51de9f3f99bc2a792fee1c160e0/core/src/main/java/jenkins/slaves/WorkspaceLocator.java) are some examples.
+
+![ClassDiagram](https://s14.postimg.org/gdzdl4ktt/class_Diagram_Logic.png)
 
 
 ## Physical View (Marco)
