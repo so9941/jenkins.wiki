@@ -25,19 +25,10 @@ This a representation of a Package Diagram present in Jenkins/Hudson.
 The Packages are imported inside the program.
 * Example of import package:
 
-`package hudson;
+``package hudson;
+``import hudson.model.Describable;
+``import hudson.model.Descriptor;
 
-import hudson.model.Descriptor;
-import hudson.model.Describable;
-import hudson.model.Hudson;
-import jenkins.ExtensionComponentSet;
-import jenkins.model.Jenkins;
-import hudson.model.ViewDescriptor;
-import hudson.model.Descriptor.FormException;
-import hudson.util.AdaptedIterator;
-import hudson.util.Memoizer;
-import hudson.util.Iterators.FlattenIterator;
-import hudson.slaves.NodeDescriptor;`
 
 ### Viewer
 ###In the Project
