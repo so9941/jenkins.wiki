@@ -59,6 +59,8 @@ Recommended Configuration for Small Team:
 
 Jenkins can run stand-alone in it’s own process using it’s own web server. It can also run as one servlet in an existing framework, such as Tomcat.
 
+Jenkins listen on port 8080.
+
 ###UML diagrams used to represent this view
 * Deployment diagrams
 
