@@ -18,7 +18,7 @@ package merge
 
 ###UML diagrams used to represent this view
 Package diagram
-![](https://s18.postimg.org/v5hzo6we1/Package.png)
+![](https://s15.postimg.org/tr3rbevcb/Package.png?2)
 ### Viewer
 ###In the Project
 
