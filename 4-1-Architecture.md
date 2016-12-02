@@ -39,7 +39,9 @@ To show an example of a _Class Diagram_ that is included in this type of view, w
 ![ClassDiagram](https://s14.postimg.org/gdzdl4ktt/class_Diagram_Logic.png)
 
 _State Diagram_
+To represent how Jenkins works, it is possible represent the flow with a state diagram. Initially the developer pushes new code into a source repository and then, Jenkins run tests and see if all are working properly. It rejects the build if they fail (optional) and can deploy to other servers if they do not fail (optional too).
 
+![StateDiagram](https://s16.postimg.org/nasl0o9xh/state_Diagram_Logic.png)
 
 ## Physical View (Marco)
 The physical view depicts the system from a system engineer's point of view. It is concerned with the topology of software components on the physical layer as well as the physical connections between these components.
