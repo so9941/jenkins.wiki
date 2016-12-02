@@ -57,6 +57,8 @@ Recommended Configuration for Small Team:
 * 1GB+ free memory
 * 50GB+ free disk space
 
+Jenkins can run stand-alone in it’s own process using it’s own web server. It can also run as one servlet in an existing framework, such as Tomcat.
+
 ###UML diagrams used to represent this view
 * Deployment diagrams
 
