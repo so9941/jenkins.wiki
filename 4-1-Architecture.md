@@ -36,7 +36,7 @@ import hudson.model.TaskListener;
 ```
 
 
-Example of a Package
+You can see ([here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/model/Action.java)) a class that is imported in Jenkins/Hudson
 ```java
 package hudson.model;
 import hudson.Functions;
