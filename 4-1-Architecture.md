@@ -20,7 +20,9 @@ package merge
 Package diagram
 ![](https://s15.postimg.org/tr3rbevcb/Package.png?2)
 This a representation of a Package Diagram present in Jenkins/Hudson.
-The Packages 
+The Packages are imported inside the program.
+* Example of import package:
+
 ### Viewer
 ###In the Project
 
