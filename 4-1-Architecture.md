@@ -62,10 +62,14 @@ Definição + Falar no projecto
 ###In the Project
 
 ## Scenarios (Todos)
-Definição + Falar no projecto
+This fifth view describe the architecture which is illustrated using a small set of use cases, or scenarios. The scenarios describe sequences of interactions between objects and between processes. They are used to identify architectural elements and to illustrate and validate the architecture design. They also serve as a starting point for tests of an architecture prototype. This view is also known as the use case view.
 
 ###UML diagrams used to represent this view
+* Use Cases diagram describing sequences of interactions between objects and between processes.
+
 ### Viewer
+* All users of other views and Evaluators.
+
 ###In the Project
 
 
