@@ -17,15 +17,19 @@ package merge
 * A package merge is "a directed relationship between two packages, that indicates that the contents of the two packages are to be combined. It is very similar to Generalization in the sense that the source element conceptually adds the characteristics of the target element to its own characteristics resulting in an element that combines the characteristics of both" In this relationship, if an element exists within both the source package and the target package, then the source element's definition will be expanded to include the target element's definition.
 
 ###UML diagrams used to represent this view
-Package diagram
+* Package diagrams
 
-![](https://s15.postimg.org/tr3rbevcb/Package.png?2)
+### Viewer
+* Programmers and Software Managers
+
+###In the Project
+_Package Diagram_
+
+![PackageDiagram](https://s15.postimg.org/tr3rbevcb/Package.png?2)
 
 This a representation of a Package Diagram present in Jenkins/Hudson.
 The Packages are imported inside the program.
 
-### Viewer
-###In the Project
 You can see ([here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FileSystemProvisionerDescriptor.java)) a package import in Jenkins/Hudson
 
 ```java
