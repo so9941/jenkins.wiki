@@ -28,6 +28,8 @@ The Packages are imported inside the program.
 ###In the Project
 Example of a package import in Jenkins/Hudson
 ```java
+package hudson;
+
 import hudson.model.Descriptor;
 import hudson.model.Hudson;
 import jenkins.ExtensionComponentSet;
