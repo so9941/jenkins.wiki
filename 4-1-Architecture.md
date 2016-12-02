@@ -19,6 +19,8 @@ package merge
 ###UML diagrams used to represent this view
 Package diagram
 ![](https://s15.postimg.org/tr3rbevcb/Package.png?2)
+This a representation of a Package Diagram present in Jenkins/Hudson.
+The Packages 
 ### Viewer
 ###In the Project
 
