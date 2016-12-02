@@ -27,6 +27,12 @@ The Packages are imported inside the program.
 ### Viewer
 ###In the Project
 Example of a package import in Jenkins/Hudson
+```java
+import hudson.model.Descriptor;
+import hudson.model.Hudson;
+import jenkins.ExtensionComponentSet;
+import jenkins.ExtensionFilter;
+```
 
 ## Logical View (Sara)
 The logical view is concerned with the functionality that the system provides to end-users. 
