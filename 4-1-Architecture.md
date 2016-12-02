@@ -71,7 +71,7 @@ This fifth view describe the architecture which is illustrated using a small set
 * All users of other views and Evaluators.
 
 ###In the Project
-Use Cases com cenários
+DESCREVER USE CASES COM CENARIOS PARA CADA UM
 
 
 ***
