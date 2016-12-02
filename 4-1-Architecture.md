@@ -36,6 +36,17 @@ import jenkins.ExtensionComponentSet;
 import jenkins.ExtensionFilter;
 ```
 
+
+Example of a Package
+```java
+package hudson.model;
+import hudson.Functions;
+import javax.annotation.CheckForNull;
+
+public interface Action extends ModelObject {
+}
+```
+
 ## Logical View (Sara)
 The logical view is concerned with the functionality that the system provides to end-users. 
 
