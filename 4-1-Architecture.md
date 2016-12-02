@@ -26,7 +26,7 @@ The Packages are imported inside the program.
 
 ### Viewer
 ###In the Project
-You can see ([here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FileSystemProvisionerDescriptor.java)) of a package import in Jenkins/Hudson
+You can see ([here](https://github.com/so9941/jenkins/blob/master/core/src/main/java/hudson/FileSystemProvisionerDescriptor.java)) a package import in Jenkins/Hudson
 
 ```java
 package hudson;
