@@ -84,7 +84,6 @@ The process view deals with the dynamic aspects of the system, explains the syst
 ###UML diagrams used to represent this view
 * Activity diagram
 
-UML diagrams to represent process view include the activity diagram.
 ### Viewer
 * Integrators
 
