@@ -29,7 +29,7 @@ The logical view is concerned with the functionality that the system provides to
 ###In the Project
 
 _Activity Diagram_ <br>
-Jenkins has already available some activity diagrams. The next example was made to help the user to understand how the plug-in behaves in distributed environements. 
+Jenkins has already available an activity diagram that was made to help the user to understand how the plug-in behaves in distributed environements. 
 
 ![plugInBehaviour](https://wiki.jenkins-ci.org/download/attachments/55935094/ActivityDiagram1.jpg?version=1&modificationDate=1300201831000)
 
