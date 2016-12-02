@@ -102,6 +102,8 @@ Recommended Configuration for Small Team:
 * 1GB+ free memory
 * 50GB+ free disk space
 
+[![Deployment Diagram.png](https://s17.postimg.org/gcnetg4rj/Deployment_Diagram.png)](https://postimg.org/image/ct1h3n21n/)
+
 ## Process View (Adalberto)
 
 The process view deals with the dynamic aspects of the system, explains the system processes and how they communicate, and focuses on the runtime behavior of the system. The process view addresses concurrency, distribution, integrators, performance, and scalability, etc.
