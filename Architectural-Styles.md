@@ -34,6 +34,8 @@ In a layered architecture, components are arranged in layers, ordered from lowes
 
 The two diagrams in next figure are equivalent. In both cases, Layer 2 provides the interface for the entire system. Layer 1 is inaccessible except to Layer 2, and Layer 0 is inaccessible except to Layer 1. Layer 0's required interfaces are provided by the underlying run-time environment.
 
+[[https://github.com/Adalberto64/Apoio/blob/master/architecture-nested.png]]
+
 ### In the Project
 
 ##Event Systems - Implicit Invocation
