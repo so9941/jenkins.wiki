@@ -30,6 +30,10 @@ In a pipe and filter style each component has a set of inputs and a set of outpu
 ##Layered
 Layered architecture focuses on the grouping of related functionality within an application into distinct layers that are stacked vertically on top of each other. Functionality within each layer is related by a common role or responsibility. Communication between layers is explicit and loosely coupled. Layering appropriately helps to support a strong separation of concerns that, in turn, supports flexibility and maintainability.
 
+In a layered architecture, components are arranged in layers, ordered from lowest to highest, such that each layer only interacts with the one below it (providing its required interfaces) and the one above it (to which it provides required interfaces). The provided interface of the top layer is the provided interface of the system.
+
+The two diagrams in next figure are equivalent. In both cases, Layer 2 provides the interface for the entire system. Layer 1 is inaccessible except to Layer 2, and Layer 0 is inaccessible except to Layer 1. Layer 0's required interfaces are provided by the underlying run-time environment.
+
 ### In the Project
 
 ##Event Systems - Implicit Invocation
