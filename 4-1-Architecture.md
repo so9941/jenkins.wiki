@@ -112,7 +112,7 @@ Recommended Configuration for Small Team:
 The process view deals with the dynamic aspects of the system, explains the system processes and how they communicate, and focuses on the runtime behavior of the system. The process view addresses concurrency, distribution, integrators, performance, and scalability, etc.
 
 ###UML diagrams used to represent this view
-* Activity diagram (tmp)
+* Activity diagram
 
 [[https://github.com/Adalberto64/Apoio/blob/master/Jenkins%20-%20Activity%20Diagram.png]]
 
