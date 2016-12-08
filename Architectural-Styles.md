@@ -28,7 +28,7 @@ In a pipe and filter style each component has a set of inputs and a set of outpu
 ### In the Project
 
 ##Layered
-Layered architecture focuses on the grouping of related functionality within an application into distinct layers that are stacked vertically on top of each other. Functionality within each layer is related by a common role or responsibility. Communication between layers is explicit and loosely coupled. Layering your application appropriately helps to support a strong separation of concerns that, in turn, supports flexibility and maintainability.
+Layered architecture focuses on the grouping of related functionality within an application into distinct layers that are stacked vertically on top of each other. Functionality within each layer is related by a common role or responsibility. Communication between layers is explicit and loosely coupled. Layering appropriately helps to support a strong separation of concerns that, in turn, supports flexibility and maintainability.
 
 ### In the Project
 
