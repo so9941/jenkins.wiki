@@ -114,7 +114,7 @@ The process view deals with the dynamic aspects of the system, explains the syst
 ###UML diagrams used to represent this view
 * Activity diagram (tmp)
 
-![](http://1.bp.blogspot.com/-xx3bfftFjYU/VcWpnwPYFJI/AAAAAAAABso/0Iy77cOGp-Q/s1600/deployment-activity-deployment.jpg)
+[[https://github.com/Adalberto64/Apoio/blob/master/Jenkins%20-%20Activity%20Diagram.png]]
 
 
 ### Viewer
