@@ -37,7 +37,7 @@ The two diagrams in next figure are equivalent. In both cases, Layer 2 provides 
 [[https://github.com/Adalberto64/Apoio/blob/master/architecture-nested.png]]
 
 ### In the Project
-An example of layered arc... can be found [here](https://wiki.jenkins-ci.org/display/JENKINS/Ruby+glue+layer)
+An example of layered architecture in Jenkins can be found [here](https://wiki.jenkins-ci.org/display/JENKINS/Ruby+glue+layer).
 
 ##Event Systems - Implicit Invocation
 
