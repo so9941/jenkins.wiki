@@ -122,7 +122,7 @@ The process view deals with the dynamic aspects of the system, explains the syst
 
 ###In the Project
 
-## Scenarios (Todos)
+## Scenarios (Adeel)
 This fifth view describe the architecture which is illustrated using a small set of use cases, or scenarios. The scenarios describe sequences of interactions between objects and between processes. They are used to identify architectural elements and to illustrate and validate the architecture design. They also serve as a starting point for tests of an architecture prototype. This view is also known as the use case view.
 
 ###UML diagrams used to represent this view
@@ -132,9 +132,7 @@ This fifth view describe the architecture which is illustrated using a small set
 * All users of other views and Evaluators.
 
 ###In the Project
-```diff
-- WRITE USE CASES WITH SCENARIOS FOR EACH ONE
-```
+![Use Cases](https://s30.postimg.org/ldksi9lhd/jenkins_usecase.jpg)
 
 
 
