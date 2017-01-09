@@ -132,7 +132,16 @@ This fifth view describe the architecture which is illustrated using a small set
 * All users of other views and Evaluators.
 
 ###In the Project
-![Use Cases](https://s30.postimg.org/ldksi9lhd/jenkins_usecase.jpg)
+In Jenkins there are two actors: developer and Jenkins master server. For each actor there are some use cases associated. To describe that, it will be presented a scenario to show the process of how the developer and the Jenkins master server will interact with the system.
+
+Carlos is a developer that uses Jenkins. Now it is the time to commit his changes to source code (1). He made that and we wants to see all commit history (2), as well as view detailed console output (3). Another thing that Carlos wants to see is if there are some errors (4), which is very important to know if there is something to correct, and also view testing pipeline (5), with the same goal.
+
+And to understand what Jenkins master server does, it will be presented all the tasks associated to this. 
+Jenkins master server first of all checks if there are new commits (6). If something is new, it will schedule build jobs (7). It also manages builds in the pipeline (8) and executes build jobs directly (9).
+The build results are presented by Jenkins master server (11), after the record (10). But if the build was faulty, it will not be dispatched.
+For this tasks, Jenkins master server dispatches builds to slaves (12), monitors that slaves (13) and checks their states (14).
+
+![Use Cases](https://s29.postimg.org/tcs1dflzb/uc_Jenkins.png)
 
 
 
