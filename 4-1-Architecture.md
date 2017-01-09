@@ -8,7 +8,7 @@ The views are used to describe the system from the viewpoint of different stakeh
 
 ***
 
-## Development View (Ricardo)
+## Development View 
 * A package diagram in the Unified Modeling Language depicts the dependencies between the packages that make up a model.
 * In addition to the standard UML Dependency relationship, there are two special types of dependencies defined between packages:
 package import
@@ -50,7 +50,7 @@ public interface Action extends ModelObject {
 }
 ```
 
-## Logical View (Sara)
+## Logical View 
 The logical view is concerned with the functionality that the system provides to end-users. 
 
 ###UML diagrams used to represent this view
@@ -78,7 +78,7 @@ To represent how Jenkins works, it is possible represent the flow with a state d
 
 ![StateDiagram](https://s24.postimg.org/7hpi1721h/state_Diagram_Logic2.png)
 
-## Physical View (Marco)
+## Physical View 
 The physical view depicts the system from a system engineer's point of view. It is concerned with the topology of software components on the physical layer as well as the physical connections between these components.
 
 ###UML diagrams used to represent this view
@@ -107,7 +107,7 @@ Recommended Configuration for Small Team:
 
 [![Deployment Diagram.png](https://s17.postimg.org/gcnetg4rj/Deployment_Diagram.png)](https://postimg.org/image/ct1h3n21n/)
 
-## Process View (Adalberto)
+## Process View
 
 The process view deals with the dynamic aspects of the system, explains the system processes and how they communicate, and focuses on the runtime behavior of the system. The process view addresses concurrency, distribution, integrators, performance, and scalability, etc.
 
@@ -122,7 +122,7 @@ The process view deals with the dynamic aspects of the system, explains the syst
 
 ###In the Project
 
-## Scenarios (Adeel)
+## Scenarios 
 This fifth view describe the architecture which is illustrated using a small set of use cases, or scenarios. The scenarios describe sequences of interactions between objects and between processes. They are used to identify architectural elements and to illustrate and validate the architecture design. They also serve as a starting point for tests of an architecture prototype. This view is also known as the use case view.
 
 ###UML diagrams used to represent this view
