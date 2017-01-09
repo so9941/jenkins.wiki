@@ -24,6 +24,7 @@ In a pipe and filter style each component has a set of inputs and a set of outpu
 Jenkins supports the "pipes and filters" arquitecture style through the use of existing plugins. The same input passes by a pipeline of jobs (a chain of jobs). That process can be used with different quality assurance steps.
 
 Build Pipeline View Plugin: [[https://wiki.jenkins-ci.org/display/JENKINS/Build+Pipeline+Plugin]]
+
 View Job Filters Plugin: [[https://wiki.jenkins-ci.org/display/JENKINS/View+Job+Filters]]
 
 ##Interpreter
