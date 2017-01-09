@@ -6,7 +6,7 @@
 
 We are students of MESW (Master in Software Engineering) at FEUP (Faculdade de Engenharia da Universidade do Porto).
 
-We are making a reverve engineering analysis of Jenkins.
+We are making a reverse engineering analysis of Jenkins.
 
 [[https://github.com/Adalberto64/Apoio/blob/master/keep-calm-and-use-jenkins.png]]
 
