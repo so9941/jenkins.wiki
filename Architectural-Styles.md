@@ -21,9 +21,13 @@ As data is persisted, the repository style is included in Jenkins.
 In a pipe and filter style each component has a set of inputs and a set of outputs. A component reads streams of data on its inputs and produces streams of data on its outputs, delivering a complete instance of the result in a standard order. This is usually accomplished by applying a local transformation to the input streams and computing incrementally so output begins before input is consumed. Hence components are termed “filters”. The connectors of this style serve as conduits for the streams, transmitting outputs of one filter to inputs of another. Hence the connectors are termed “pipes”.
 
 ### In the Project
+Jenkins 
 
 ##Interpreter
+Jenkins supports the "pipes and filters" arquitecture style through the use of existing plugins. The same input passes by a pipeline of jobs (a chain of jobs). That process can be used with different quality assurance steps.
 
+Build Pipeline View Plugin: [[https://wiki.jenkins-ci.org/display/JENKINS/Build+Pipeline+Plugin]]
+View Job Filters Plugin: [[https://wiki.jenkins-ci.org/display/JENKINS/View+Job+Filters]]
 
 ### In the Project
 
