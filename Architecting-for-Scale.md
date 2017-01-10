@@ -1,8 +1,8 @@
-When Jenkins requirements grow, this grow will be reflected in the _Jenkins master's architecture_, independently this growth be vertical or horizontal.
+When Jenkins requirements grow, this grow will be reflected in the <b>Jenkins master's architecture</b>, independently this growth be vertical or horizontal.
 
-* _Vertical growth_ is when a master’s load is increased by having more configured jobs or orchestrating more frequent builds. This may also mean that more teams are depending on that one master.
+* <b>Vertical growth</b> is when a master’s load is increased by having more configured jobs or orchestrating more frequent builds. This may also mean that more teams are depending on that one master.
 
-* _Horizontal growth_ is the creation of additional masters within an organization to accommodate new teams or projects, rather than adding these things to an existing single master.
+* <b>Horizontal growth</b> is the creation of additional masters within an organization to accommodate new teams or projects, rather than adding these things to an existing single master.
 
 There are some things that we have to be careful relating with each approach to scaling Jenkins. Here are some things to consider when we are choosing a strategy for scaling a organization's Jenkins instances (this is what official Jenkins recommends): 
 
@@ -17,11 +17,15 @@ Consider segregating the most vital projects to separate masters to minimize the
 
 <h3>How important is a fast start-up time for your Jenkins instance? </h3>The more jobs a master has configured, the longer it takes to load Jenkins after an upgrade or a crash. The use of folders and views to organize jobs can limit the number of that need to be rendered on start up.
 
-<h1>Why scaling Jenkins?</h1>
+<h2>Why scaling Jenkins?</h2>
 
 A Jenkins master can operate by itself both managing the build environment and executing the builds with its own executors and resources. If you stick with this "standalone" configuration you will most likely run out of resources when the number or the load of your projects increase.
 
 To come back up and running with your Jenkins infrastructure you will need to enhance the master (increasing memory, number of CPUs, etc). The time it takes to maintain and upgrade the machine, the master together with all the build environment will be down, the jobs will be stopped and the whole Jenkins infrastructure will be unusable.
 
 Scaling Jenkins in such a scenario would be extremely painful and would introduce many "idle" periods where all the resources assigned to your build environment are useless.
+
+<h2> How to scale Jenkins' architecture? </h2>
+
+In a distributed builds environment, the Jenkins master will use its resources to only handle HTTP requests and manage the build environment. As Jenkins supports the "master/agent" mode, the workload of building projects are delegated to multiple agents. So, the actual execution of builds will be delegated to the agents. </b>With this configuration it is possible to horizontally scale an architecture, which allows a single Jenkins installation to host a large number of projects and build environments.</b>
 
