@@ -17,7 +17,7 @@ Consider segregating the most vital projects to separate masters to minimize the
 
 <h3>How important is a fast start-up time for your Jenkins instance? </h3>The more jobs a master has configured, the longer it takes to load Jenkins after an upgrade or a crash. The use of folders and views to organize jobs can limit the number of that need to be rendered on start up.
 
-<h1>Why is it necessary scaling Jenkins?</h1>
+<h1>Why scaling Jenkins?</h1>
 
 A Jenkins master can operate by itself both managing the build environment and executing the builds with its own executors and resources. If you stick with this "standalone" configuration you will most likely run out of resources when the number or the load of your projects increase.
 
