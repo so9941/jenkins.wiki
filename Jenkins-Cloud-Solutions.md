@@ -17,3 +17,9 @@ The combination of the CloudBees Jenkins Platform and Microsoft Azure creates th
 * Seamlessly connect and integrate CloudBees Jenkins Platform with the Microsoft development solution stack, including setup CI/CD pipelines for your Git repositories with the Visual Studio Online extension.
 
 [More about Jenkins Azure](https://www.cloudbees.com/partners/platform/microsoft)
+
+
+## Red Hat
+
+
+## Jenkins on Container Engine
