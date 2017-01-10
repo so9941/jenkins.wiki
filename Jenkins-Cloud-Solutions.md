@@ -12,10 +12,12 @@ DevOps teams can access the CloudBees Jenkins Platform through Amazon Marketplac
 ## CloudBees Jenkins Platform for Azure
 The combination of the CloudBees Jenkins Platform and Microsoft Azure creates the perfect environment for accelerating application delivery. Commercial enterprises and government agencies can access Jenkins via the Azure Marketplace and use the elasticity of Azure to easily provision CD infrastructures and interact with Azure services such as Azure Web Apps and Compute.
 
-* Use the elasticity of Microsoft Azure to easily scale continuous delivery infrastructures and deliver with Azure web apps.
-* Use the Azure command line interface (CLI) from within the CloudBees Jenkins Platform pipelines to interact with Azure services.
-* Seamlessly connect and integrate CloudBees Jenkins Platform with the Microsoft development solution stack, including setup CI/CD pipelines for your Git repositories with the Visual Studio Online extension.
+# Benefits:
 
+* Automate the application delivery lifecycle for mobile, web and (IoT) apps on Azure through continuous delivery.
+* Leverage your existing Azure infrastructure to reduce costs.
+* Simplify purchase and installation with packaged and Azure-optimized configurations available for direct purchase via the Azure Marketplace.
+* Craft custom instance sizing for your enterprise-scale deployment and provision your virtual machines with the Azure Marketplace images.
 [More about Jenkins Azure](https://www.cloudbees.com/partners/platform/microsoft)
 
 
