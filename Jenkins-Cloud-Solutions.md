@@ -23,6 +23,13 @@ The combination of the CloudBees Jenkins Platform and Microsoft Azure creates th
 
 
 ## Red Hat
+Red Hat and CloudBees can help you deliver higher quality software—faster. The combination of CloudBees and Red Hat gives enterprises the ability to provision and deploy Jenkins in minutes and scale resources up and down, as needed. With a shared foundation in open innovation and an eye for enterprise-scale, Red Hat and CloudBees together make accelerating software delivery easy.
 
+#### Solutions
+* Enables developers to build, test and deploy applications using OpenShift by Red Hat and run on JBoss Enterprise Application Platform (EAP).
+* Leverages the Red Hat command line interface (CLI) from within CD pipelines created on the CloudBees Jenkins Platform to interact with JBoss EAP and OpenShift services.
+* Enables enterprise organizations to easily manage large, complex Jenkins environments across multiple OpenShift clusters.
+
+[More about Jenkins Red Hat](https://www.cloudbees.com/partners/platform/red-hat)
 
 ## Jenkins on Container Engine
