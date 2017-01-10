@@ -6,3 +6,6 @@
 
 ## Milestone 2
 [4+1 Architecture] (https://github.com/so9941/jenkins/wiki/4+1-Architecture)
+
+##Milestone 3
+[Jenkins in the Cloud] (https://github.com/so9941/jenkins/wiki/Jenkins-in-the-Cloud)
