@@ -23,9 +23,9 @@ A Jenkins master can operate by itself both managing the build environment and e
 
 To come back up and running with your Jenkins infrastructure you will need to enhance the master (increasing memory, number of CPUs, etc). The time it takes to maintain and upgrade the machine, the master together with all the build environment will be down, the jobs will be stopped and the whole Jenkins infrastructure will be unusable.
 
-Scaling Jenkins in such a scenario would be extremely painful and would introduce many "idle" periods where all the resources assigned to your build environment are useless.
+<b> Scaling Jenkins in such a scenario would be extremely painful and would introduce many "idle" periods where all the resources assigned to your build environment are useless.</b>
 
 <h2> How to scale Jenkins' architecture? </h2>
 
-In a distributed builds environment, the Jenkins master will use its resources to only handle HTTP requests and manage the build environment. As Jenkins supports the "master/agent" mode, the workload of building projects are delegated to multiple agents. So, the actual execution of builds will be delegated to the agents. </b>With this configuration it is possible to horizontally scale an architecture, which allows a single Jenkins installation to host a large number of projects and build environments.</b>
+In a distributed builds environment, the Jenkins master will use its resources to only handle HTTP requests and manage the build environment. As Jenkins supports the "master/agent" mode, the workload of building projects are delegated to multiple agents. So, the actual execution of builds will be delegated to the agents. <b>With this configuration it is possible to horizontally scale an architecture, which allows a single Jenkins installation to host a large number of projects and build environments.</b>
 
