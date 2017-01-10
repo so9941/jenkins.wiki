@@ -18,6 +18,7 @@ The combination of the CloudBees Jenkins Platform and Microsoft Azure creates th
 * Leverage your existing Azure infrastructure to reduce costs.
 * Simplify purchase and installation with packaged and Azure-optimized configurations available for direct purchase via the Azure Marketplace.
 * Craft custom instance sizing for your enterprise-scale deployment and provision your virtual machines with the Azure Marketplace images.
+
 [More about Jenkins Azure](https://www.cloudbees.com/partners/platform/microsoft)
 
 
