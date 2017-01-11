@@ -57,12 +57,14 @@ Bitnami makes it easy to run Jenkins in the cloud, locally or virtually. The Bit
 
 * Up-to-date
 
-We track every release of Jenkins and update our stack shortly after it's released.
+    We track every release of Jenkins and update our stack shortly after it's released.
 
 * Secure
 
-If serious security issues are discovered, we provide new versions of Jenkins as soon as possible, often within hours of the availability of a fix.
+    If serious security issues are discovered, we provide new versions of Jenkins as soon as possible, often within hours of the availability of a fix.
 
 * Consistent
 
-With Bitnami, you get the same software stack and configuration regardless of where you are deploying Jenkins or other Bitnami Applications. This makes it easy to migrate between different platforms.
+    With Bitnami, you get the same software stack and configuration regardless of where you are deploying Jenkins or other Bitnami Applications. This makes it easy to migrate between different platforms.
+
+[More about Jenkins Bitnami](https://bitnami.com/stack/jenkins)
