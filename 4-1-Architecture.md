@@ -119,6 +119,9 @@ The process view deals with the dynamic aspects of the system, explains the syst
 
 ###In the Project
 
+In this project is possible to see an activity diagram that represents the Jenkins job for deployment. 
+The first step is to trigger Jenkins job for deployment, followed by executing shell script. After that, it is sent a notification before deployment. If build failed, it is sent other notification (fail notification). In the other case, if build is in progress, it is sent too a fail notification, but if it is not in progress, build is disabled and it is started the deployment, build is enabled, it is made an application health summary, and at the end, it is sent a build success notification.
+
 [[https://github.com/Adalberto64/Apoio/blob/master/Jenkins%20-%20Activity%20Diagram.png]]
 
 ## Scenarios 
