@@ -45,3 +45,13 @@ When you need to set up a continuous delivery (CD) pipeline, deploying Jenkins o
 * Container Engine leverages the Google global load balancer to route web traffic to your instance. The load balancer handles SSL termination, and provides a global IP address that routes users to your web front end on one of the fastest paths from the point of presence closest to your users through the Google backbone network.
 
 [More about Jenkins Conteiner Engine](https://cloud.google.com/solutions/jenkins-on-container-engine)
+
+
+## Bitnami Jenkins
+The Bitnami Jenkins Stack provides a one-click install solution for Jenkins. Download installers and virtual machines, or run your own Jenkins server in the cloud.
+
+Jenkins CI is an open source continuous integration server. It supports multiple SCM tools including CVS, Subversion and Git. It can execute Apache Ant and Apache Maven-based projects as well as arbitrary scripts.
+
+* Why use the Bitnami Jenkins Stack?
+
+    Bitnami makes it easy to run Jenkins in the cloud, locally or virtually. The Bitnami Jenkins Stack is:
