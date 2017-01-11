@@ -33,3 +33,11 @@ Red Hat and CloudBees can help you deliver higher quality software—faster. The
 [More about Jenkins Red Hat](https://www.cloudbees.com/partners/platform/red-hat)
 
 ## Jenkins on Container Engine
+Jenkins is an open-source automation server that lets you flexibly orchestrate your build, test, and deployment pipelines. Container Engine is a hosted version of Kubernetes, a powerful cluster manager and orchestration system for containers.
+
+When you need to set up a continuous delivery (CD) pipeline, deploying Jenkins on Container Engine provides important benefits over a standard VM-based deployment:
+* When your build process uses containers, one virtual host can run jobs against different operating systems.
+* Container Engine provides ephemeral build executors, allowing each build to run in a clean environment that’s identical to the builds before it.
+
+** As part of the ephemerality of the build executors, the Container Engine cluster is only utilized when builds are actively running, leaving resources available for other cluster tasks such as batch processing jobs.
+** Build executors launch in seconds.
