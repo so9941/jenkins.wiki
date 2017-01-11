@@ -37,8 +37,11 @@ In computer science, an interpreter is a computer program that directly executes
 Early versions of Lisp programming language and Dartmouth BASIC would be examples of the first type. Perl, Python, MATLAB, and Ruby are examples of the second, while UCSD Pascal is an example of the third type. Source programs are compiled ahead of time and stored as machine independent code, which is then linked at run-time and executed by an interpreter and/or compiler (for JIT systems). Some systems, such as Smalltalk and contemporary versions of BASIC and Java may also combine two and three. Interpreters of various types have also been constructed for many languages traditionally associated with compilation, such as Algol, Fortran, Cobol and C/C++
 
 ### In the Project
+Jenkins has a few plugins that helps the developers to use other languages scripts inside Jenkins commando line. 
+Heres an Example:
 
 [An example of a script in "R"  being used in Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/R+Plugin)
+
 ##Layered
 Layered architecture focuses on the grouping of related functionality within an application into distinct layers that are stacked vertically on top of each other. Functionality within each layer is related by a common role or responsibility. Communication between layers is explicit and loosely coupled. Layering appropriately helps to support a strong separation of concerns that, in turn, supports flexibility and maintainability.
 
