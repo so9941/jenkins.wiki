@@ -52,6 +52,17 @@ The Bitnami Jenkins Stack provides a one-click install solution for Jenkins. Dow
 
 Jenkins CI is an open source continuous integration server. It supports multiple SCM tools including CVS, Subversion and Git. It can execute Apache Ant and Apache Maven-based projects as well as arbitrary scripts.
 
-* Why use the Bitnami Jenkins Stack?
+### Why use the Bitnami Jenkins Stack?
+Bitnami makes it easy to run Jenkins in the cloud, locally or virtually. The Bitnami Jenkins Stack is:
 
-    Bitnami makes it easy to run Jenkins in the cloud, locally or virtually. The Bitnami Jenkins Stack is:
+* Up-to-date
+
+We track every release of Jenkins and update our stack shortly after it's released.
+
+* Secure
+
+If serious security issues are discovered, we provide new versions of Jenkins as soon as possible, often within hours of the availability of a fix.
+
+* Consistent
+
+With Bitnami, you get the same software stack and configuration regardless of where you are deploying Jenkins or other Bitnami Applications. This makes it easy to migrate between different platforms.
