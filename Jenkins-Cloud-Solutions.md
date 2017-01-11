@@ -39,5 +39,5 @@ When you need to set up a continuous delivery (CD) pipeline, deploying Jenkins o
 * When your build process uses containers, one virtual host can run jobs against different operating systems.
 * Container Engine provides ephemeral build executors, allowing each build to run in a clean environment that’s identical to the builds before it.
 
-** As part of the ephemerality of the build executors, the Container Engine cluster is only utilized when builds are actively running, leaving resources available for other cluster tasks such as batch processing jobs.
-** Build executors launch in seconds.
+        As part of the ephemerality of the build executors, the Container Engine cluster is only utilized when builds are actively running, leaving resources available for other cluster tasks such as batch processing jobs.
+        Build executors launch in seconds.
