@@ -41,3 +41,7 @@ When you need to set up a continuous delivery (CD) pipeline, deploying Jenkins o
 
         As part of the ephemerality of the build executors, the Container Engine cluster is only utilized when builds are actively running, leaving resources available for other cluster tasks such as batch processing jobs.
         Build executors launch in seconds.
+
+* Container Engine leverages the Google global load balancer to route web traffic to your instance. The load balancer handles SSL termination, and provides a global IP address that routes users to your web front end on one of the fastest paths from the point of presence closest to your users through the Google backbone network.
+
+[More about Jenkins Conteiner Engine](https://cloud.google.com/solutions/jenkins-on-container-engine)
