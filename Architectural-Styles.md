@@ -38,6 +38,7 @@ Early versions of Lisp programming language and Dartmouth BASIC would be example
 
 ### In the Project
 
+[An example of a script in "R"  being used in Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/R+Plugin)
 ##Layered
 Layered architecture focuses on the grouping of related functionality within an application into distinct layers that are stacked vertically on top of each other. Functionality within each layer is related by a common role or responsibility. Communication between layers is explicit and loosely coupled. Layering appropriately helps to support a strong separation of concerns that, in turn, supports flexibility and maintainability.
 
